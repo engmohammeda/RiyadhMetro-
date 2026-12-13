@@ -71,7 +71,8 @@ test('every translation key used by the markup exists in the dictionary', () => 
 test('all eight interface languages cover the redesign copy', () => {
   const { I18N, LANGS } = require('../web/i18n.js');
   const newKeys = ['hero.title1', 'hero.title2', 'hero.description', 'hero.tapHint', 'hero.railStations',
-    'linesShowcase.title1', 'guideShowcase.title1', 'dataShowcase.title1', 'metric.places', 'top.back'];
+    'linesShowcase.title1', 'guideShowcase.title1', 'dataShowcase.title1', 'metric.places', 'top.back',
+    'nav.free', 'freeTeaser.title1', 'freeTeaser.desc', 'freeTeaser.cta', 'freeTeaser.sources'];
   Object.keys(LANGS).forEach(lang => {
     const missing = newKeys.filter(k => !I18N[lang][k]);
     assert.deepEqual(missing, [], `${lang} is missing: ${missing.join(', ')}`);
@@ -137,7 +138,7 @@ test('fonts are self-hosted so the interface renders identically offline', () =>
 
 test('PWA shell is versioned and caches the new modules and fonts', () => {
   const worker = read('web/sw.js');
-  assert.match(worker, /var VERSION = 'rm-v7'/, 'cache version bumped for the public-transport release');
+  assert.match(worker, /var VERSION = 'rm-v8'/, 'cache version bumped for the free-destinations release');
   for (const asset of ["'./i18n.js'", "'./hero.js'", "'./lib/live.js'", "'./vendor/fonts/fonts.css'",
     "'./transport.html'", "'./transport.js'", "'./transport.css'", "'./lib/transit.js'", "'./data/transit-data.js'"]) {
     assert.ok(worker.includes(asset), `${asset} cached for offline use`);

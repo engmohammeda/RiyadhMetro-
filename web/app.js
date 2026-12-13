@@ -1202,6 +1202,9 @@
       { f: 'riyadh-metro.geojson', ic: '{ }', tag: 'GeoJSON', d: ar ? 'المسارات والمحطات بألوان simplestyle — Leaflet وMapLibre وQGIS' : 'Lines and stations with simplestyle colours — Leaflet, MapLibre, QGIS' },
       { f: 'riyadh-metro-stations.csv', ic: '📊', tag: 'CSV', d: ar ? 'جدول المحطات: الأسماء والإحداثيات والمسارات والروابط' : 'Station table: names, coordinates, lines and links' },
       { f: 'riyadh-metro-places.geojson', ic: '📍', tag: 'GeoJSON', d: ar ? '~50 وجهة مع أقرب محطة ومسافة المشي' : '~50 destinations with nearest station and walking distance' },
+      { f: 'riyadh-free-destinations.csv', ic: '🎟️', tag: 'CSV', d: ar ? '65 وجهة مجانية واقتصادية: السعر، الأوقات، أقرب محطة، المشي، الحافلات والمصادر' : '65 free/budget destinations: price, hours, nearest station, walk, buses and sources' },
+      { f: 'riyadh-free-destinations.geojson', ic: '🌊', tag: 'GeoJSON', d: ar ? 'نقاط الوجهات المجانية والاقتصادية بلون يحدد فئة التكلفة' : 'Free/budget destination points coloured by cost level' },
+      { f: 'riyadh-free-destinations.json', ic: '{ }', tag: 'JSON', d: ar ? 'الدليل الكامل: 28 واجهة وممشى، عروض التذاكر، 43 مصدراً' : 'Full catalogue: 28 waterfronts/promenades, fare discounts, 43 sources' },
       { f: 'riyadh-metro-network.json', ic: '🕸️', tag: 'API', d: ar ? 'الشبكة القابلة للتوجيه: المقاطع والمسافات وأزمنة التبديل' : 'Routable network: segments, distances, transfer penalties' },
       { f: 'riyadh-metro.gpx', ic: '🛰️', tag: 'GPX', d: ar ? 'نقاط ومسارات لأجهزة GPS وOsmAnd' : 'Waypoints and tracks for GPS devices and OsmAnd' },
       { f: 'riyadh-metro-diagram' + (ar ? '' : '-en') + '.svg', ic: '🚇', tag: 'SVG', d: ar ? 'مخطط الشبكة للطباعة والتضمين (عربي/إنجليزي)' : 'Network diagram for print and embedding (EN/AR)' },
@@ -1280,11 +1283,13 @@
       '<li>في تطبيق خرائط Google على الجوال: المحفوظة ← الخرائط ← اختر الخريطة لتظهر المسارات فوق الخريطة أثناء التنقل.</li></ol>' +
       dl('../dist/riyadh-metro-stations.csv', '📊', 'riyadh-metro-stations.csv', 'جدول المحطات (عربي/إنجليزي، الإحداثيات، المسارات، روابط خرائط Google) — يُستورد أيضاً في My Maps وExcel') +
       dl('../dist/riyadh-metro-places.csv', '📍', 'riyadh-metro-places.csv', 'الوجهات الشهيرة (مولات، مستشفيات، معالم…) مع أقرب محطة ومسافة المشي — طبقة إضافية في My Maps') +
+      dl('../dist/riyadh-free-destinations.csv', '🎟️', 'riyadh-free-destinations.csv', 'دليل الوجهات المجانية والاقتصادية: 65 وجهة مع السعر والأوقات وأقرب محطة ومسافة المشي وخطوط الحافلات ومصادر كل معلومة') +
       '<div class="section-title">🚇 مخطط الشبكة</div>' +
       dl('../dist/riyadh-metro-diagram.svg', '🚇', 'riyadh-metro-diagram.svg', 'المخطط التخطيطي للشبكة بصيغة SVG (عربي) — للطباعة أو التضمين، وبالإنجليزية: riyadh-metro-diagram-en.svg') +
       '<div class="section-title">🧩 للمطوّرين</div>' +
       dl('../dist/riyadh-metro.geojson', '{ }', 'riyadh-metro.geojson', 'المسارات + المحطات بصيغة GeoJSON مع ألوان simplestyle — Google Maps Data Layer، Leaflet، MapLibre، QGIS') +
       dl('../dist/riyadh-metro-places.geojson', '{ }', 'riyadh-metro-places.geojson', 'الوجهات مع أقرب محطة ومسافة المشي بصيغة GeoJSON') +
+      dl('../dist/riyadh-free-destinations.geojson', '🌊', 'riyadh-free-destinations.geojson', 'الوجهات المجانية والاقتصادية كنقاط GeoJSON ملوّنة حسب التكلفة، مع فهرس كل الواجهات في ملف JSON') +
       dl('../dist/riyadh-metro-network.json', '🕸️', 'riyadh-metro-network.json', 'الشبكة القابلة للتوجيه: المقاطع بين المحطات، المسافات، الأزمنة التقديرية، زمن التبديل') +
       dl('../dist/riyadh-metro.gpx', '🛰️', 'riyadh-metro.gpx', 'نقاط المحطات + مسارات الخطوط لأجهزة GPS وOsmAnd وGarmin') +
       '<p class="hint">صفحة <a href="google-maps.html">google-maps.html</a> تعرض الشبكة ومخطط الرحلات مباشرة على Google Maps JavaScript API (تحتاج مفتاح API خاص بك).</p>' +
@@ -1304,11 +1309,13 @@
       '<li>In the Google Maps mobile app: Saved → Maps → pick the map to overlay the lines while navigating.</li></ol>' +
       dl('../dist/riyadh-metro-stations.csv', '📊', 'riyadh-metro-stations.csv', 'Station table (Arabic/English names, coordinates, lines, Google Maps links) — also imports into My Maps and Excel') +
       dl('../dist/riyadh-metro-places.csv', '📍', 'riyadh-metro-places.csv', 'Popular destinations (malls, hospitals, landmarks…) with nearest station and walking distance — an extra My Maps layer') +
+      dl('../dist/riyadh-free-destinations.csv', '🎟️', 'riyadh-free-destinations.csv', 'Free/budget destination guide: 65 places with prices, hours, nearest station, walking distance, bus routes and sources') +
       '<div class="section-title">🚇 Network diagram</div>' +
       dl('../dist/riyadh-metro-diagram-en.svg', '🚇', 'riyadh-metro-diagram-en.svg', 'Schematic network diagram as SVG (English) — print or embed it; Arabic: riyadh-metro-diagram.svg') +
       '<div class="section-title">🧩 For developers</div>' +
       dl('../dist/riyadh-metro.geojson', '{ }', 'riyadh-metro.geojson', 'Lines + stations as GeoJSON with simplestyle colours — Google Maps Data Layer, Leaflet, MapLibre, QGIS') +
       dl('../dist/riyadh-metro-places.geojson', '{ }', 'riyadh-metro-places.geojson', 'Destinations with nearest station and walking distance as GeoJSON') +
+      dl('../dist/riyadh-free-destinations.geojson', '🌊', 'riyadh-free-destinations.geojson', 'Free/budget destinations as GeoJSON points coloured by cost, plus the complete waterfront index in JSON') +
       dl('../dist/riyadh-metro-network.json', '🕸️', 'riyadh-metro-network.json', 'Routable network: inter-station segments, distances, estimated run times, transfer penalties') +
       dl('../dist/riyadh-metro.gpx', '🛰️', 'riyadh-metro.gpx', 'Station waypoints + line tracks for GPS devices, OsmAnd, Garmin') +
       '<p class="hint"><a href="google-maps.html">google-maps.html</a> renders the network and the planner directly on the Google Maps JavaScript API (needs your own API key).</p>' +

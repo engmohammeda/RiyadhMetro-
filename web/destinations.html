@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07100d">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="دليل الوجهات المجانية والاقتصادية في الرياض على مسار مترو الرياض وحافلاتها: مكتبات، حدائق، متاحف، واجهات، علم وتراث، وأسواق التخفيضات — مع أقرب محطة ومسافة المشي وخطوط الحافلات ومصادر كل معلومة.">
+  <title>الوجهات المجانية والاقتصادية على مترو الرياض | Riyadh Metro</title>
+  <link rel="icon" type="image/png" href="icons/favicon.png">
+  <link rel="stylesheet" href="vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="destinations.css">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('rm.theme');
+        var dark = stored ? stored === 'dark' : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches === false);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }
+    })();
+  </script>
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Dataset","name":"Free and budget-friendly destinations near Riyadh Metro","alternateName":"الوجهات المجانية والاقتصادية قرب مترو الرياض","description":"A curated, sourced catalogue of free and low-cost destinations in Riyadh resolved to the nearest metro station, walking time and Riyadh Bus routes.","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"inLanguage":["ar","en"]}
+  </script>
+</head>
+<body class="dest-page">
+  <a class="skip-link" href="#dest-content" data-d18n="skip">تخطَّ إلى الدليل</a>
+
+  <header class="topbar" id="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <rect x=".75" y=".75" width="38.5" height="38.5" rx="12.5" class="bm-plate"/>
+            <path class="bm-track" d="M10.5 29.5V14.2l9.5 10.6 9.5-10.6v15.3"/>
+            <circle cx="10.5" cy="12.4" r="2.6" fill="#00ADE5"/>
+            <circle cx="20" cy="26.4" r="2.6" fill="#F0493A"/>
+            <circle cx="29.5" cy="12.4" r="2.6" fill="#FFD105"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-overline" aria-hidden="true">RIYADH METRO</span>
+          <span class="brand-name">مترو الرياض</span>
+        </span>
+      </a>
+
+      <nav class="mainnav" aria-label="التنقل الرئيسي">
+        <a href="index.html" data-d18n="nav.home">الرئيسية</a>
+        <a href="index.html#network-workspace" data-d18n="nav.plan">خطّط رحلتك</a>
+        <a href="transport.html" data-d18n="nav.transport">الحافلات والمناطق</a>
+        <a href="destinations.html" class="active" aria-current="page" data-d18n="nav.free">الوجهات المجانية</a>
+        <a href="#dest-waterfronts" data-d18n="nav.waterfronts">كل الواجهات</a>
+      </nav>
+
+      <div class="top-actions">
+        <button id="btn-theme" type="button" title="الوضع الداكن" aria-label="تغيير المظهر">🌙</button>
+        <label class="sr-only" for="lang-select" data-d18n="lang.label">لغة الواجهة</label>
+        <select id="lang-select" aria-label="لغة الواجهة">
+          <option value="ar">العربية</option>
+          <option value="en">English</option>
+        </select>
+        <a class="top-cta" href="index.html#network-workspace" data-d18n="nav.cta">خطّط رحلتك</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="dest-content">
+    <!-- ══════════════════════════════ hero ══════════════════════════════ -->
+    <section class="fd-hero" aria-labelledby="fd-title">
+      <div class="shell fd-hero-grid">
+        <div>
+          <p class="section-eyebrow"><span class="section-eyebrow-line" aria-hidden="true"></span><span data-d18n="hero.eyebrow">دليل الوجهات · مفتوح وموثّق</span></p>
+          <h1 id="fd-title" class="display"><span data-d18n="hero.title1">الرياض المجانية،</span><br><em data-d18n="hero.title2">على بُعد محطة.</em></h1>
+          <p class="fd-lead" data-d18n="hero.lead">كل الوجهات المجانية والاقتصادية التي تصلها بمترو الرياض أو حافلاتها أو بمشية قصيرة: مكتبات، حدائق، متاحف وتراث، واجهات ومماشٍ، وجهات علمية، أسواق شعبية وصالات التخفيضات. لكل وجهة أقرب محطة، زمن المشي، خطوط الحافلات، السعر، أوقات العمل، ومصادر المعلومة.</p>
+          <div class="fd-hero-actions">
+            <a class="btn primary" href="#dest-directory" data-d18n="hero.browse">تصفّح كل الوجهات</a>
+            <a class="btn ghost" href="#dest-waterfronts" data-d18n="hero.waterfronts">🌊 كل الواجهات</a>
+            <a class="btn ghost" href="#dest-transit" data-d18n="hero.discount">تخفيضات التذاكر</a>
+          </div>
+        </div>
+        <div class="fd-hero-stats" id="dest-stats" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════ fare discounts ════════════════════════ -->
+    <section class="fd-transit" id="dest-transit" aria-labelledby="fd-transit-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="section-eyebrow"><span class="section-eyebrow-line" aria-hidden="true"></span><span data-d18n="transit.eyebrow">قبل أن تتحرّك</span></p>
+          <h2 id="fd-transit-title" class="section-title-h"><span data-d18n="transit.title1">التذكرة نفسها،</span> <em data-d18n="transit.title2">وخصم يصل إلى النصف.</em></h2>
+        </header>
+        <ul class="fd-notes" id="dest-transit-notes"></ul>
+        <p class="fd-notes-src" id="dest-transit-src"></p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ every waterfront ══════════════════════ -->
+    <section class="fd-waterfronts" id="dest-waterfronts" aria-labelledby="fd-wf-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="section-eyebrow"><span class="section-eyebrow-line" aria-hidden="true"></span><span data-d18n="wf.eyebrow">فهرس الواجهات · لا يُغفل أحدها</span></p>
+          <h2 id="fd-wf-title" class="section-title-h"><span data-d18n="wf.title1">كل الواجهات والمماشي</span> <em data-d18n="wf.title2">بحكمها وطريقة الوصول.</em></h2>
+          <p class="section-desc" data-d18n="wf.desc">فهرس شامل لكل واجهة وكورنيش وممشى مائي ورد في البحث، مع المجاني والرمزي والمشروط والمدفوع والموسمي وقيد الإنشاء. الوجهات التي تنطبق عليها شروط الدليل لها بطاقة كاملة في الفهرس أدناه.</p>
+        </header>
+        <div class="fd-wf-grid" id="dest-waterfront-list"></div>
+        <p class="fd-wf-note" id="dest-waterfront-note"></p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════ directory ══════════════════════════ -->
+    <section class="fd-directory" id="dest-directory" aria-labelledby="fd-dir-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="section-eyebrow"><span class="section-eyebrow-line" aria-hidden="true"></span><span data-d18n="dir.eyebrow">65 وجهة · بيانات مفتوحة</span></p>
+          <h2 id="fd-dir-title" class="section-title-h"><span data-d18n="dir.title1">كل الوجهات</span> <em data-d18n="dir.title2">في مكان واحد.</em></h2>
+          <p class="section-desc" data-d18n="dir.desc">ابحث بالاسم أو الحي أو المحطة، وصفِّ حسب النوع والتكلفة والمسار، أو اعرض فقط ما يمكن الوصول إليه مشياً. كل بطاقة تذكر مصدر معلوماتها.</p>
+        </header>
+
+        <div class="fd-controls" id="dest-controls">
+          <div class="fd-search-row">
+            <label class="fd-search">
+              <span class="sr-only" data-d18n="ctrl.searchAria">ابحث عن وجهة</span>
+              <span aria-hidden="true">🔎</span>
+              <input id="dest-search" type="search" placeholder="ابحث: المتحف الوطني، حديقة، مكتبة، كيو، الدرعية…" autocomplete="off" enterkeyhint="search">
+            </label>
+            <label class="fd-select"><span data-d18n="ctrl.cost">التكلفة</span>
+              <select id="dest-cost">
+                <option value="all" data-d18n="ctrl.all">الكل</option>
+                <option value="free" data-d18n="ctrl.free">مجاني تماماً</option>
+                <option value="low" data-d18n="ctrl.low">رسوم رمزية</option>
+                <option value="discount" data-d18n="ctrl.discount">تخفيض / مجاني مشروط</option>
+              </select>
+            </label>
+            <label class="fd-select"><span data-d18n="ctrl.line">مسار المترو</span>
+              <select id="dest-line"><option value="all" data-d18n="ctrl.all">الكل</option></select>
+            </label>
+            <label class="fd-select"><span data-d18n="ctrl.sort">الترتيب</span>
+              <select id="dest-sort">
+                <option value="walk" data-d18n="ctrl.sortWalk">أقرب مشياً</option>
+                <option value="name" data-d18n="ctrl.sortName">الاسم</option>
+                <option value="cost" data-d18n="ctrl.sortCost">التكلفة</option>
+              </select>
+            </label>
+          </div>
+          <div class="fd-filter-row">
+            <div class="fd-chips" id="dest-cats" role="group" aria-label="تصفية حسب النوع"></div>
+            <label class="fd-check"><input type="checkbox" id="dest-walk"><span data-d18n="ctrl.walkOnly">مشي قصير فقط (≤ 16 دقيقة)</span></label>
+            <button class="ghost-link" id="dest-reset" type="button" data-d18n="ctrl.reset">مسح الفلاتر</button>
+          </div>
+          <p class="fd-count" id="dest-count" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="fd-layout">
+          <aside class="fd-map-wrap" aria-label="خريطة الوجهات">
+            <div id="dest-map" role="region" aria-label="خريطة الوجهات المجانية والاقتصادية في الرياض"></div>
+            <div class="fd-map-legend" id="dest-map-legend"></div>
+          </aside>
+          <div class="fd-cards" id="dest-cards" aria-live="polite"></div>
+        </div>
+
+        <details class="fd-index">
+          <summary data-d18n="index.title">فهرس سريع بكل الوجهات (الاسم · المحطة · المشي)</summary>
+          <div class="fd-index-scroll"><table id="dest-index-table"></table></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ sources ═══════════════════════════ -->
+    <section class="fd-sources" id="dest-sources" aria-labelledby="fd-src-title">
+      <div class="shell">
+        <header class="section-head">
+          <p class="section-eyebrow"><span class="section-eyebrow-line" aria-hidden="true"></span><span data-d18n="src.eyebrow">شفافية البيانات</span></p>
+          <h2 id="fd-src-title" class="section-title-h"><span data-d18n="src.title1">من أين جاءت</span> <em data-d18n="src.title2">كل معلومة؟</em></h2>
+          <p class="section-desc" data-d18n="src.desc">بُني الدليل من بحث على الإنترنت والخرائط المفتوحة (OpenStreetMap / Nominatim) وأدلة ميدانية لمحطات المترو، مع مصادر الأسعار الرسمية والصحفية. الأسعار والأوقات إرشادية وقد تتغير — تحقق قبل الزيارة.</p>
+        </header>
+        <ol class="fd-source-list" id="dest-source-list"></ol>
+        <div class="fd-downloads">
+          <h3 data-d18n="src.downloads">حمّل البيانات كاملة</h3>
+          <div class="fd-download-row">
+            <a class="btn small" href="../dist/riyadh-free-destinations.csv" download>📊 CSV</a>
+            <a class="btn small" href="../dist/riyadh-free-destinations.geojson" download>🗺️ GeoJSON</a>
+            <a class="btn small" href="../dist/riyadh-free-destinations.json" download>{ } JSON</a>
+            <a class="btn small ghost" href="../data/free-destinations.json" target="_blank" rel="noopener" data-d18n="src.sourceFile">ملف المصدر</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fd-footer">
+    <div class="shell fd-footer-inner">
+      <p data-d18n="footer.note">مشروع مجتمعي مستقل وغير رسمي، غير تابع للهيئة الملكية لمدينة الرياض أو مشغّل النقل العام. الأسعار والأوقات إرشادية.</p>
+      <nav class="footer-links" aria-label="روابط التذييل">
+        <a href="index.html" data-d18n="nav.home">الرئيسية</a>
+        <a href="transport.html" data-d18n="nav.transport">الحافلات والمناطق</a>
+        <a href="https://github.com/engmohammeda/RiyadhMetro-" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="data/destinations-data.js"></script>
+  <script src="destinations.js"></script>
+</body>
+</html>

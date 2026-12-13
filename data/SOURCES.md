@@ -11,6 +11,7 @@
 | `bus/shapes.json` | المسار الهندسي لكل اتجاه (117 اتجاهاً، 117 خطاً) | ملف «طرق الحافلات حسب الاتجاه» نفسه: `Geographical coordinates` لكل مسار/اتجاه |
 | `districts.json` | 133 حياً مع المضلّعات والمراكز وعدد المحطات والمسارات | `aabuabat/Riyadh-Districts` → `Riyadh Districts.topojson` (حدود موثّقة بحسب البريد السعودي، 134 حياً، دُمج `Al Deerah` المكرر) |
 | `park-and-ride.json` | 17 موقف «اركن واركب» بسعات منشورة (6,154 موقفاً) + 4 مواقف للحافلات + قواعد الاستخدام | الهيئة الملكية لمدينة الرياض (`rcrc.gov.sa` — 19 موقعاً بسعة 400–600 سيارة) + شروط استخدام المواقف (`rpt.sa`) + جدول المواقف بحسب المسار (riyadhmetroguide، فبراير 2026) — السعات المنشورة فقط، وما لا يُنشر يبقى `null` |
+| `free-destinations.json` | 65 وجهة مجانية/اقتصادية، فهرس 28 واجهة وممشى، أسعار/أوقات/عروض، أقرب محطة ومسارات الحافلات و43 مرجعاً | بحث على الإنترنت + خرائط OpenStreetMap / Nominatim + أدلة ميدانية لمحطات المترو (riyadhmetroguide.com) + مصادر رسمية (RPT، واحة الملك سلمان للعلوم، Visit Saudi، واس) وصحفية/مجتمعية. السجل الكامل بالروابط والتواريخ داخل `sources[]` في الملف نفسه |
 
 ## الحافلات والأحياء — ملاحظات إضافية
 
@@ -21,6 +22,14 @@
 - **مسارا 160 و180** ناقصان في المصدر (3 و4 محطات)، و**المسار 180** بكامله في مرحلة «بعد 5.2» (غير مفتوح). تُعرض البيانات كما نُشرت مع تحذير.
 - **السرعات والترددات تقديرية** (`config.json → busModel`): BRT 24 كم/س كل 7 دقائق، رئيسي 21 كم/س كل 12، قطاعي 18 كم/س كل 18، تغذوي 16 كم/س كل 25. المشغّل لا ينشر جداول زمنية ولا ملف GTFS رسمياً؛ `dist/gtfs/` تولّده هذه الأداة من نفس البيانات.
 - **مواقف اركن واركب:** السعات المنشورة فقط مُدرجة؛ المواقع التي لم تُنشر سعتها تظهر بلا رقم. راجع تطبيق درب قبل الاعتماد على توفر مكان.
+
+## الوجهات المجانية والاقتصادية — سجل المصادر
+
+جمعنا البيانات أولاً من الإنترنت والخرائط: قوائم تايم أوت الرياض (العربية والإنجليزية) للأنشطة المجانية، دليل مترو الرياض الميداني للحدائق والمكتبات والمتاحف (27 حديقة / 26 محطة مع أرقام المخارج)، صفحات الوصول بالحافلات 660 و922 والدرعية، وبيانات RPT الرسمية لخصم 50٪ على بطاقة درب. أُضيفت إحداثيات OpenStreetMap عبر Nominatim حين توفرت، وإلا استُخدمت إحداثيات المشروع أو إحداثيات تقريبية معلَّمة بـ`coordinateSource: "approx"`. فهرس «كل الواجهات» يضم أيضاً المصادر الإخبارية لافتتاح ذا قروڤ، وصفحات Visit Saudi وواتس أون وتايم أوت للزلال وليسن فالي والبجيري وفيا رياض وبوليفارد وورلد.
+
+- السجل الكامل (43 مرجعاً مع العنوان ثنائي اللغة والرابط ونوع المصدر وتاريخ التحقق 2026-12-13) في `free-destinations.json → sources[]`؛ كل وجهة وكل مدخل في `waterfrontIndex[]` يشير إلى معرفات من هذا السجل.
+- أسعار الحدائق والمتاحف وعروض «الصالة الاقتصادية / كيو» مأخوذة من تغطيات صحفية أو مجتمعية وليست تسعيرة المشغّل؛ تُعرض كإرشادية مع تنبيه بالتحقق قبل الزيارة. لم نتحقق من فرع مستقل باسم «الصالة الاقتصادية» في الرياض، فأُدرج الملف باسم `discount-halls-riyadh` مع توضيح الفرق عن «كيو».
+- `access: "bus"` يعني أن الوجهة ليست ضمن مشية قصيرة من المترو؛ تُعرض مع `busNote` وأرقام الحافلات المتاحة، ولا تُسوَّق على أنها قريبة مشياً. «مجاني» يعني عدم وجود رسوم دخول للمنطقة العامة فقط.
 
 ## ملاحظات على الجودة
 
@@ -42,5 +51,6 @@
 - **Stations & alignments** come from the Riyadh public-transport operator's open route data (Riyadh Bus / RCRC public site) as mirrored in the public repository `aqar-app/Riyadh-Metro-Routes-and-Stations`.
 - **Station order** is derived by projecting stations on the alignment; **structure type** (elevated / underground / at-grade) comes from a community dataset and is indicative only.
 - **Official lengths / opening dates** are from public announcements (176.4 km in total; phased openings 1 Dec 2024, 15 Dec 2024, 5 Jan 2025).
+- **Free/budget destinations** come from web and OpenStreetMap/Nominatim research plus field-checked metro guides, official fare/science sources and press coverage; the full 43-reference registry with URLs and check dates lives in `free-destinations.json → sources[]`. Prices and hours are indicative.
 - **Run times are estimates** (65 km/h average + 50 s dwell per stop + transfer penalties) — the operator does not publish inter-station timings.
 - Code is MIT-licensed; the project is unofficial and not affiliated with RCRC or the metro operators.

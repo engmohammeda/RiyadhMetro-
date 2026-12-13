@@ -1,0 +1,2611 @@
+{
+ "type": "FeatureCollection",
+ "name": "riyadh-free-destinations",
+ "metadata": {
+  "updated": "2026-12-13",
+  "count": 65,
+  "source": "data/free-destinations.json"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "king-fahad-national-library",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.686494,
+     24.6855672
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "king-fahad-national-library",
+    "name_ar": "مكتبة الملك فهد الوطنية",
+    "name_en": "King Fahad National Library",
+    "category": "library",
+    "category_ar": "مكتبات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "يومياً — راجع موقع المكتبة لأوقات الزيارة",
+    "district_ar": "العليا / حي المعرض",
+    "summary_ar": "صرح ثقافي ومعماري بواجهة نسيجية بيضاء؛ قاعات مطالعة هادئة وواي فاي ومعارض صغيرة. الدخول مجاني بتسجيل بسيط عند الاستقبال.",
+    "status": "",
+    "station": "king-fahad-library",
+    "station_ar": "مكتبة الملك فهد",
+    "station_en": "King Fahad Library",
+    "station_lines": "1",
+    "exit": "",
+    "walk_m": 529,
+    "walk_min": 7,
+    "access": "walk",
+    "bus_routes": "926",
+    "coordinate_source": "osm",
+    "sources": "library-station;rama-blog;nominatim;wanderlog",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.685567%2C46.686494",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.690295,46.687035&destination=24.6855672,46.686494&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "king-abdulaziz-public-library",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7083007,
+     24.6479073
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "king-abdulaziz-public-library",
+    "name_ar": "مكتبة الملك عبدالعزيز العامة (دارة الملك عبدالعزيز)",
+    "name_en": "King Abdulaziz Public Library / Darah",
+    "category": "library",
+    "category_ar": "مكتبات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "الفوطة / المركز التاريخي",
+    "summary_ar": "مكتبة عامة ومركز توثيق تاريخي داخل المركز التاريخي؛ قاعات قراءة ومعارض وثائق عن تاريخ المملكة، والدخول مجاني.",
+    "status": "",
+    "station": "national-museum",
+    "station_ar": "المتحف الوطني",
+    "station_en": "National Museum",
+    "station_lines": "1;5",
+    "exit": "",
+    "walk_m": 572,
+    "walk_min": 8,
+    "access": "walk",
+    "bus_routes": "150",
+    "coordinate_source": "osm",
+    "sources": "museum-station;walking-tour;nominatim;rama-blog",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.647907%2C46.708301",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.645274,46.713158&destination=24.6479073,46.7083007&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "national-museum",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7104,
+     24.6473
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "national-museum",
+    "name_ar": "المتحف الوطني السعودي",
+    "name_en": "National Museum of Saudi Arabia",
+    "category": "museum",
+    "category_ar": "متاحف ومعارض",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "الإثنين–الأربعاء والسبت 9 ص–7 م · الخميس 9 ص–10 م · الجمعة 2 م–10 م · الأحد مغلق",
+    "district_ar": "المركز التاريخي / الفوطة",
+    "summary_ar": "ثماني قاعات تعرض تاريخ شبه الجزيرة وحضاراتها وجيولوجيتها، مع حدائق وبحيرات وممرات خارجية مجانية حول المبنى.",
+    "status": "",
+    "station": "national-museum",
+    "station_ar": "المتحف الوطني",
+    "station_en": "National Museum",
+    "station_lines": "1;5",
+    "exit": "",
+    "walk_m": 358,
+    "walk_min": 5,
+    "access": "walk",
+    "bus_routes": "150",
+    "coordinate_source": "repo",
+    "sources": "timeout-ar;timeout-en;walking-tour;rama-blog;repo",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.647300%2C46.710400",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.645274,46.713158&destination=24.6473,46.7104&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "masmak-fortress",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7133,
+     24.6313
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "masmak-fortress",
+    "name_ar": "قصر المصمك",
+    "name_en": "Masmak Fortress",
+    "category": "heritage",
+    "category_ar": "تراث وتاريخ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "السبت–الخميس 8 ص–12 م و4 م–9 م (تتحقق أوقات الجمعة)",
+    "district_ar": "الديرة / قلب الرياض القديم",
+    "summary_ar": "قلعة طينية من القرن التاسع عشر تحكي قصة استرداد الرياض عام 1902؛ متحف صغير بخرائط وصور وأسلحة، والدخول مجاني.",
+    "status": "",
+    "station": "qasr-al-hokm",
+    "station_ar": "قصر الحكم",
+    "station_en": "Qasr Al Hokm",
+    "station_lines": "1;3",
+    "exit": "",
+    "walk_m": 386,
+    "walk_min": 5,
+    "access": "walk",
+    "bus_routes": "16;170",
+    "coordinate_source": "repo",
+    "sources": "walking-tour;rama-blog;museums;repo",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.631300%2C46.713300",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.628853,46.716015&destination=24.6313,46.7133&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "king-abdulaziz-historical-center",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7098,
+     24.6478
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "king-abdulaziz-historical-center",
+    "name_ar": "المركز التاريخي للملك عبدالعزيز (الحدائق والممرات)",
+    "name_en": "King Abdulaziz Historical Centre (gardens & walks)",
+    "category": "heritage",
+    "category_ar": "تراث وتاريخ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "المساحات الخارجية مفتوحة يومياً",
+    "district_ar": "المربع / الفوطة",
+    "summary_ar": "مجمع ثقافي يضم المتحف الوطني والمكتبة وقصر المربع وست حدائق وممرات مظللة وبرج المياه — التجول في ساحاته مجاني.",
+    "status": "",
+    "station": "national-museum",
+    "station_ar": "المتحف الوطني",
+    "station_en": "National Museum",
+    "station_lines": "1;5",
+    "exit": "",
+    "walk_m": 441,
+    "walk_min": 6,
+    "access": "walk",
+    "bus_routes": "150",
+    "coordinate_source": "approx",
+    "sources": "museum-station;walking-tour;timeout-ar",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.647800%2C46.709800",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.645274,46.713158&destination=24.6478,46.7098&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "king-abdulaziz-memorial-hall",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7112,
+     24.6489
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "king-abdulaziz-memorial-hall",
+    "name_ar": "قاعة الملك عبدالعزيز التذكارية",
+    "name_en": "King Abdulaziz Memorial Hall",
+    "category": "museum",
+    "category_ar": "متاحف ومعارض",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "المركز التاريخي",
+    "summary_ar": "معرض مجاني لمقتنيات الملك المؤسس وصوره وسياراته التاريخية، مقابل المتحف الوطني مباشرة.",
+    "status": "",
+    "station": "national-museum",
+    "station_ar": "المتحف الوطني",
+    "station_en": "National Museum",
+    "station_lines": "1;5",
+    "exit": "",
+    "walk_m": 449,
+    "walk_min": 6,
+    "access": "walk",
+    "bus_routes": "150",
+    "coordinate_source": "approx",
+    "sources": "rama-blog;museum-station;wanderlog",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.648900%2C46.711200",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.645274,46.713158&destination=24.6489,46.7112&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "murabba-palace",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.709,
+     24.6472
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "murabba-palace",
+    "name_ar": "قصر المربع التاريخي",
+    "name_en": "Murabba Palace",
+    "category": "heritage",
+    "category_ar": "تراث وتاريخ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "المربع",
+    "summary_ar": "مقر الحكم الملكي السابق بطابع نجدي طيني؛ الساحات الخارجية ومحيط القصر مجانية للزيارة والتصوير.",
+    "status": "",
+    "station": "national-museum",
+    "station_ar": "المتحف الوطني",
+    "station_en": "National Museum",
+    "station_lines": "1;5",
+    "exit": "",
+    "walk_m": 472,
+    "walk_min": 6,
+    "access": "walk",
+    "bus_routes": "150",
+    "coordinate_source": "repo",
+    "sources": "museum-station;blue-line-parks;repo;museum-station",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.647200%2C46.709000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.645274,46.713158&destination=24.6472,46.709&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "riyadh-water-tower",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7105,
+     24.6446
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "riyadh-water-tower",
+    "name_ar": "برج مياه الرياض (حديقة الوطن)",
+    "name_en": "Riyadh Water Tower",
+    "category": "heritage",
+    "category_ar": "تراث وتاريخ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "الفوطة",
+    "summary_ar": "أحد أشهر معالم الرياض القديمة، يمكن مشاهدته وتصويره مجاناً من الساحات المحيطة بحديقة الوطن.",
+    "status": "",
+    "station": "national-museum",
+    "station_ar": "المتحف الوطني",
+    "station_en": "National Museum",
+    "station_lines": "1;5",
+    "exit": "1",
+    "walk_m": 279,
+    "walk_min": 4,
+    "access": "walk",
+    "bus_routes": "150",
+    "coordinate_source": "osm",
+    "sources": "alwatan-station;museum-station;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.644600%2C46.710500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.645274,46.713158&destination=24.6446,46.7105&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "al-faisal-museum",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6853,
+     24.6908
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "al-faisal-museum",
+    "name_ar": "متحف الفيصل للفن العربي الإسلامي",
+    "name_en": "Al Faisal Museum for Arab-Islamic Art",
+    "category": "museum",
+    "category_ar": "متاحف ومعارض",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "السبت–الخميس 9 ص–9 م (الجمعة مغلق — تحقق من حالة الافتتاح)",
+    "district_ar": "العليا",
+    "summary_ar": "مقتنيات إسلامية نادرة ومخطوطات ومعرض «سردية الحضارة العربية الإسلامية» في مجمع الفيصلية، والدخول مجاني.",
+    "status": "",
+    "station": "king-fahad-library",
+    "station_ar": "مكتبة الملك فهد",
+    "station_en": "King Fahad Library",
+    "station_lines": "1",
+    "exit": "",
+    "walk_m": 184,
+    "walk_min": 2,
+    "access": "walk",
+    "bus_routes": "926",
+    "coordinate_source": "approx",
+    "sources": "rama-blog;museums",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.690800%2C46.685300",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.690295,46.687035&destination=24.6908,46.6853&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "saker-al-jazirah-museum",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7370781,
+     24.7527913
+    ]
+   },
+   "properties": {
+    "marker-color": "#f0b429",
+    "marker-size": "medium",
+    "id": "saker-al-jazirah-museum",
+    "name_ar": "متحف صقر الجزيرة للطيران",
+    "name_en": "Saqr Al Jazira Aviation Museum",
+    "category": "science",
+    "category_ar": "علم ومعرفة",
+    "cost": "low",
+    "cost_ar": "رسوم رمزية (أقل من 20 ريال)",
+    "price_ar": "10 ريال للكبار · 5 ريال للأطفال/الطلاب",
+    "hours_ar": "يومياً 4 م–9 م (تختلف المصادر)",
+    "district_ar": "حي الملك عبدالله / الدائري الشرقي",
+    "summary_ar": "أكثر من 30 طائرة حقيقية ومجسمات ومحاكاة طيران وساحة خارجية — تذكرة رمزية تجعله من أرخص المتاحف العائلية.",
+    "status": "",
+    "station": "riyadh-exhibition-center",
+    "station_ar": "مركز الرياض للمعارض",
+    "station_en": "Riyadh Exhibition Center",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 1027,
+    "walk_min": 14,
+    "access": "walk",
+    "bus_routes": "",
+    "coordinate_source": "osm",
+    "sources": "museums;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.752791%2C46.737078",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.754602,46.727109&destination=24.7527913,46.7370781&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "at-turaif",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5733836,
+     24.7329962
+    ]
+   },
+   "properties": {
+    "marker-color": "#00ADE5",
+    "marker-size": "medium",
+    "id": "at-turaif",
+    "name_ar": "حي الطريف بالدرعية (موقع تراث عالمي)",
+    "name_en": "At-Turaif District, Diriyah (UNESCO)",
+    "category": "heritage",
+    "category_ar": "تراث وتاريخ",
+    "cost": "discount",
+    "cost_ar": "تخفيض / دخول مجاني مشروط",
+    "price_ar": "مجاناً قبل 5 م · نحو 50 ريال مساءً",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "الدرعية / الطريف",
+    "summary_ar": "مسقط الدولة السعودية الأولى بعمارة نجدية طينية، ممرات ومتاحف وساحات مفتوحة على وادي حنيفة.",
+    "status": "",
+    "station": "king-saud-university",
+    "station_ar": "جامعة الملك سعود",
+    "station_en": "King Saud University",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 6099,
+    "walk_min": 81,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "osm",
+    "sources": "walking-tour;timeout-ar;nominatim;diriyah-metro",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.732996%2C46.573384",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.710306,46.628357&destination=24.7329962,46.5733836&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bujairi-terrace",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.576,
+     24.7335
+    ]
+   },
+   "properties": {
+    "marker-color": "#00ADE5",
+    "marker-size": "medium",
+    "id": "bujairi-terrace",
+    "name_ar": "واجهة البجيري (الدرعية)",
+    "name_en": "Bujairi Terrace",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "discount",
+    "cost_ar": "تخفيض / دخول مجاني مشروط",
+    "price_ar": "التجول نهاراً مجاني · حجز مسائي مدفوع",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "الدرعية",
+    "summary_ar": "ممرات ومطلات نجدية حديثة على وادي حنيفة بإطلالة مباشرة على الطريف؛ التجول في الساحات العامة لا يحتاج تذكرة نهاراً.",
+    "status": "",
+    "station": "king-saud-university",
+    "station_ar": "جامعة الملك سعود",
+    "station_en": "King Saud University",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 5884,
+    "walk_min": 78,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "walking-tour;rosnamah;timeout-ar;diriyah-metro",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.733500%2C46.576000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.710306,46.628357&destination=24.7335,46.576&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "deera-square",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7126,
+     24.6308
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "deera-square",
+    "name_ar": "ساحة الديرة (ميدان العدل) وساحة الصفاة",
+    "name_en": "Deera Square & Safat Square",
+    "category": "heritage",
+    "category_ar": "تراث وتاريخ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوحة 24 ساعة",
+    "district_ar": "الديرة",
+    "summary_ar": "ساحة تاريخية مفتوحة أمام جامع الإمام تركي وقصر الحكم؛ مكان مجاني للتصوير والمشي بين أزقة الديرة القديمة.",
+    "status": "",
+    "station": "qasr-al-hokm",
+    "station_ar": "قصر الحكم",
+    "station_en": "Qasr Al Hokm",
+    "station_lines": "1;3",
+    "exit": "",
+    "walk_m": 407,
+    "walk_min": 5,
+    "access": "walk",
+    "bus_routes": "16;170",
+    "coordinate_source": "approx",
+    "sources": "walking-tour;rosnamah",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.630800%2C46.712600",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.628853,46.716015&destination=24.6308,46.7126&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "souq-al-zal",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7114,
+     24.6318
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "souq-al-zal",
+    "name_ar": "سوق الزل",
+    "name_en": "Souq Al Zal",
+    "category": "market",
+    "category_ar": "أسواق شعبية",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "يومياً من نحو 3:30 م حتى 10:30 م",
+    "district_ar": "الديرة",
+    "summary_ar": "أقدم أسواق الرياض الشعبية: سجاد، عود، بخار، مشالح ومقتنيات تراثية؛ الدخول مجاني والمساومة جزء من التجربة.",
+    "status": "",
+    "station": "qasr-al-hokm",
+    "station_ar": "قصر الحكم",
+    "station_en": "Qasr Al Hokm",
+    "station_lines": "1;3",
+    "exit": "",
+    "walk_m": 570,
+    "walk_min": 8,
+    "access": "walk",
+    "bus_routes": "16;170",
+    "coordinate_source": "repo",
+    "sources": "souq-zal;walking-tour;repo",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.631800%2C46.711400",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.628853,46.716015&destination=24.6318,46.7114&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "thumairi-gold-souq",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.714,
+     24.63
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "thumairi-gold-souq",
+    "name_ar": "سوق الثميري والذهب",
+    "name_en": "Thumairi & Gold Souq",
+    "category": "market",
+    "category_ar": "أسواق شعبية",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "الديرة / الثميري",
+    "summary_ar": "شارع تراثي للمشغولات الذهبية والساعات والعطور؛ التجول ومقارنة الأسعار مجاني تماماً.",
+    "status": "",
+    "station": "qasr-al-hokm",
+    "station_ar": "قصر الحكم",
+    "station_en": "Qasr Al Hokm",
+    "station_lines": "1;3",
+    "exit": "",
+    "walk_m": 240,
+    "walk_min": 3,
+    "access": "walk",
+    "bus_routes": "170",
+    "coordinate_source": "repo",
+    "sources": "walking-tour;repo",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.630000%2C46.714000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.628853,46.716015&destination=24.63,46.714&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "king-salman-science-oasis",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6378,
+     24.7176
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "king-salman-science-oasis",
+    "name_ar": "واحة الملك سلمان للعلوم",
+    "name_en": "King Salman Science Oasis",
+    "category": "science",
+    "category_ar": "علم ومعرفة",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "القاعات العلمية والحدائق مجانية · برامج من 15 ريال",
+    "hours_ar": "راجع موقع الواحة للحجز ومواعيد القاعات",
+    "district_ar": "طريق الملك عبدالله / جامعة الملك سعود",
+    "summary_ar": "أكبر منصة علمية تفاعلية في المملكة: قاعات الطاقة والحياة والفضاء، مسرح وقبة فلكية ومسارات حدائق على وادي الليسن.",
+    "status": "",
+    "station": "king-salman-oasis",
+    "station_ar": "واحة الملك سلمان",
+    "station_en": "King Salman Oasis",
+    "station_lines": "2",
+    "exit": "1",
+    "walk_m": 101,
+    "walk_min": 1,
+    "access": "walk",
+    "bus_routes": "350",
+    "coordinate_source": "approx",
+    "sources": "spa-oasis;science-oasis;metro-parks;timeout-ar",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.717600%2C46.637800",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.717063,46.638607&destination=24.7176,46.6378&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "science-garden",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6936,
+     24.7409
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "science-garden",
+    "name_ar": "حديقة العلوم",
+    "name_en": "Science Garden",
+    "category": "science",
+    "category_ar": "علم ومعرفة",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "طريق الملك عبدالله / حي النزهة",
+    "summary_ar": "حديقة حديثة بممرات مشي مظللة ومساحات خضراء قرب وزارة التعليم وممشى جامعة الأمير سلطان؛ التجول مجاني.",
+    "status": "",
+    "station": "ministry-of-education",
+    "station_ar": "وزارة التعليم",
+    "station_en": "Ministry of Education",
+    "station_lines": "2;5",
+    "exit": "1",
+    "walk_m": 153,
+    "walk_min": 2,
+    "access": "walk",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "metro-parks;green-line-parks",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.740900%2C46.693600",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.740113,46.694842&destination=24.7409,46.6936&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "al-watan-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7104818,
+     24.6446132
+    ]
+   },
+   "properties": {
+    "marker-color": "#f0b429",
+    "marker-size": "medium",
+    "id": "al-watan-park",
+    "name_ar": "حديقة الوطن",
+    "name_en": "Al Watan Park",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "low",
+    "cost_ar": "رسوم رمزية (أقل من 20 ريال)",
+    "price_ar": "نحو 10 ريال للبالغ · 20 ريال للطفل مع لعبة",
+    "hours_ar": "طلاب المدارس والجامعات 8 ص–12 م · العائلات 4 م–12 م (الجمعة حتى 9 م)",
+    "district_ar": "الفوطة / المركز التاريخي",
+    "summary_ar": "حديقة تاريخية بجانب المتحف الوطني وبرج المياه، بمسطحات خضراء ومسرح وملاعب ومناطق ألعاب.",
+    "status": "",
+    "station": "national-museum",
+    "station_ar": "المتحف الوطني",
+    "station_en": "National Museum",
+    "station_lines": "1;5",
+    "exit": "1",
+    "walk_m": 280,
+    "walk_min": 4,
+    "access": "walk",
+    "bus_routes": "150",
+    "coordinate_source": "osm",
+    "sources": "alwatan-station;watan-prices;metro-parks;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.644613%2C46.710482",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.645274,46.713158&destination=24.6446132,46.7104818&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "al-futah-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7091144,
+     24.6390381
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "al-futah-park",
+    "name_ar": "حديقة الفوطة",
+    "name_en": "Al Futah (Al Fouta) Park",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوحة يومياً",
+    "district_ar": "الفوطة",
+    "summary_ar": "من أقدم حدائق الرياض (1957) بمساحة 40 ألف م²: ممرات مشاة 872 م، مضامير جري، ملاعب ومسرح ثقافي، بلا رسوم دخول.",
+    "status": "",
+    "station": "al-batha",
+    "station_ar": "البطحاء",
+    "station_en": "Al Bat'ha",
+    "station_lines": "1",
+    "exit": "",
+    "walk_m": 613,
+    "walk_min": 8,
+    "access": "walk",
+    "bus_routes": "16;170",
+    "coordinate_source": "osm",
+    "sources": "blue-line-parks;nominatim;wanderlog",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.639038%2C46.709114",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.637035,46.714766&destination=24.6390381,46.7091144&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "al-murabba-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7019,
+     24.6642
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "al-murabba-park",
+    "name_ar": "حديقة المربع",
+    "name_en": "Al Murabba Park",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "المربع",
+    "summary_ar": "مساحة خضراء قرب قصر المربع ودارة الملك عبدالعزيز، مناسبة للاسترخاء بعد جولة المتاحف المجانية.",
+    "status": "",
+    "station": "al-murabba",
+    "station_ar": "المربع",
+    "station_en": "Al Murabba",
+    "station_lines": "1",
+    "exit": "2",
+    "walk_m": 91,
+    "walk_min": 1,
+    "access": "walk",
+    "bus_routes": "920",
+    "coordinate_source": "approx",
+    "sources": "metro-parks;blue-line-parks",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.664200%2C46.701900",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.664925,46.702307&destination=24.6642,46.7019&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "al-oud-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.72041,
+     24.6279362
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "al-oud-park",
+    "name_ar": "حديقة العود",
+    "name_en": "Al Oud Park",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "العود / البطحاء",
+    "summary_ar": "حديقة حيّية ظليلة بأشجار معمّرة ومناطق لعب للأطفال ومقاعد، والدخول مجاني.",
+    "status": "",
+    "station": "al-owd",
+    "station_ar": "العود",
+    "station_en": "Al Owd",
+    "station_lines": "1",
+    "exit": "2",
+    "walk_m": 266,
+    "walk_min": 4,
+    "access": "walk",
+    "bus_routes": "7;915",
+    "coordinate_source": "osm",
+    "sources": "metro-parks;blue-line-parks;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.627936%2C46.720410",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.625734,46.72145&destination=24.6279362,46.72041&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "al-shallal-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.727,
+     24.6109
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "al-shallal-park",
+    "name_ar": "حديقة الشلال",
+    "name_en": "Ash Shallal (Waterfall) Park",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "منفوحة",
+    "summary_ar": "حديقة صغيرة قرب محطة منفوحة بمسطحات خضراء وشلال مائي وجلسات عائلية مجانية.",
+    "status": "",
+    "station": "manfouhah",
+    "station_ar": "منفوحة",
+    "station_en": "Manfouhah",
+    "station_lines": "1",
+    "exit": "1",
+    "walk_m": 66,
+    "walk_min": 1,
+    "access": "walk",
+    "bus_routes": "7;12;910",
+    "coordinate_source": "approx",
+    "sources": "metro-parks",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.610900%2C46.727000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.610544,46.727522&destination=24.6109,46.727&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "al-khaleej-al-hamra-parks",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7755,
+     24.777
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "al-khaleej-al-hamra-parks",
+    "name_ar": "حديقتي الخليج والحمراء",
+    "name_en": "Al Khaleej & Al Hamra Parks",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوحة يومياً",
+    "district_ar": "الحمراء",
+    "summary_ar": "مساحات خضراء واسعة وممرات مرتبة وملعب كرة قدم بجوار الحمراء مول ومحطة المترو؛ الدخول مجاني.",
+    "status": "",
+    "station": "al-hamra",
+    "station_ar": "الحمراء",
+    "station_en": "Al Hamra",
+    "station_lines": "2;6",
+    "exit": "2",
+    "walk_m": 167,
+    "walk_min": 2,
+    "access": "walk",
+    "bus_routes": "943",
+    "coordinate_source": "approx",
+    "sources": "red-line-parks;metro-parks",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.777000%2C46.775500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.775949,46.776687&destination=24.777,46.7755&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "al-farsi-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7942,
+     24.7827
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "al-farsi-park",
+    "name_ar": "حديقة الفارسي",
+    "name_en": "Al Farsi Park",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "الخليج",
+    "summary_ar": "حديقة ملاصقة لمحطة الخليج على المسار الأحمر، مناسبة لاستراحة قصيرة مجانية أثناء التنقل.",
+    "status": "",
+    "station": "al-khaleej",
+    "station_ar": "الخليج",
+    "station_en": "Al Khaleej",
+    "station_lines": "2",
+    "exit": "2",
+    "walk_m": 58,
+    "walk_min": 1,
+    "access": "walk",
+    "bus_routes": "540",
+    "coordinate_source": "approx",
+    "sources": "metro-parks",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.782700%2C46.794200",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.782246,46.794474&destination=24.7827,46.7942&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mountain-climbing-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.797,
+     24.785
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "mountain-climbing-park",
+    "name_ar": "حديقة تسلق الجبال",
+    "name_en": "Mountain Climbing Park",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "الخليج",
+    "summary_ar": "حديقة مجانية بتصميم جبلي تفاعلي: حبال تسلق، زحاليق كبيرة، تلال خضراء ومناطق للسكوتر والدراجات.",
+    "status": "",
+    "station": "al-khaleej",
+    "station_ar": "الخليج",
+    "station_en": "Al Khaleej",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 399,
+    "walk_min": 5,
+    "access": "walk",
+    "bus_routes": "540;943",
+    "coordinate_source": "approx",
+    "sources": "red-line-parks;metro-parks",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.785000%2C46.797000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.782246,46.794474&destination=24.785,46.797&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "as-sarawat-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6859,
+     24.7375
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "as-sarawat-park",
+    "name_ar": "حديقة السروات",
+    "name_en": "As Sarawat Park",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "الورود / طريق الملك عبدالعزيز",
+    "summary_ar": "حديقة حيّية مجانية بممرات مشي وألعاب أطفال قرب محطة طريق الملك عبدالعزيز.",
+    "status": "",
+    "station": "king-abdulaziz-road",
+    "station_ar": "طريق الملك عبدالعزيز",
+    "station_en": "King Abdulaziz Road",
+    "station_lines": "2",
+    "exit": "2",
+    "walk_m": 93,
+    "walk_min": 1,
+    "access": "walk",
+    "bus_routes": "11;928",
+    "coordinate_source": "approx",
+    "sources": "metro-parks",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.737500%2C46.685900",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.736825,46.685355&destination=24.7375,46.6859&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "an-nahdah-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7602,
+     24.6739
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "an-nahdah-park",
+    "name_ar": "حديقة النهضة",
+    "name_en": "An Nahdah Park",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "حي جرير",
+    "summary_ar": "حديقة صغيرة مجانية على بُعد 150 م من محطة حي جرير على المسار البرتقالي.",
+    "status": "",
+    "station": "jarir-district",
+    "station_ar": "حي جرير",
+    "station_en": "Jarir District",
+    "station_lines": "3",
+    "exit": "1",
+    "walk_m": 87,
+    "walk_min": 1,
+    "access": "walk",
+    "bus_routes": "924",
+    "coordinate_source": "approx",
+    "sources": "metro-parks",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.673900%2C46.760200",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.673146,46.760446&destination=24.6739,46.7602&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "salam-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7083465,
+     24.6200169
+    ]
+   },
+   "properties": {
+    "marker-color": "#f0b429",
+    "marker-size": "medium",
+    "id": "salam-park",
+    "name_ar": "منتزه سلام",
+    "name_en": "Salam Park",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "low",
+    "cost_ar": "رسوم رمزية (أقل من 20 ريال)",
+    "price_ar": "نحو 5.75 ريال للشخص",
+    "hours_ar": "يومياً (تختلف الساعات موسمياً)",
+    "district_ar": "الدحو / وسط الرياض",
+    "summary_ar": "واحة خضراء وبحيرة وثماني مناطق لعب ومسارات مظللة؛ تذكرة رمزية تجعله من أرخص المنتزهات العائلية.",
+    "status": "",
+    "station": "courts-complex",
+    "station_ar": "مجمع المحاكم",
+    "station_en": "Courts Complex",
+    "station_lines": "3",
+    "exit": "2",
+    "walk_m": 876,
+    "walk_min": 12,
+    "access": "walk",
+    "bus_routes": "910",
+    "coordinate_source": "osm",
+    "sources": "salam-prices;blue-line-parks;metro-parks;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.620017%2C46.708346",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.62691,46.712547&destination=24.6200169,46.7083465&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "king-abdullah-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7369593,
+     24.6665593
+    ]
+   },
+   "properties": {
+    "marker-color": "#f0b429",
+    "marker-size": "medium",
+    "id": "king-abdullah-park",
+    "name_ar": "منتزه الملك عبدالله بالملز (الحديقة المضيئة)",
+    "name_en": "King Abdullah Park, Al Malaz",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "low",
+    "cost_ar": "رسوم رمزية (أقل من 20 ريال)",
+    "price_ar": "نحو 10 ريال للكبار · 5 ريال للأطفال",
+    "hours_ar": "شتاءً 1 م–11 م · صيفاً 3 م–12 م (تختلف حسب الموسم)",
+    "district_ar": "الملز",
+    "summary_ar": "أكبر حدائق وسط الرياض بمسارات مشي نحو 4 كم، بحيرة ونافورات وعروض إضاءة؛ رسوم دخول بسيطة.",
+    "status": "",
+    "station": "al-malaz",
+    "station_ar": "الملز",
+    "station_en": "Al Malaz",
+    "station_lines": "3",
+    "exit": "1",
+    "walk_m": 1030,
+    "walk_min": 14,
+    "access": "walk",
+    "bus_routes": "10;922",
+    "coordinate_source": "osm",
+    "sources": "kap-prices;salam-prices;metro-parks;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.666559%2C46.736959",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.66028,46.744447&destination=24.6665593,46.7369593&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "prince-fahd-al-farhan-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.735,
+     24.665
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "prince-fahd-al-farhan-park",
+    "name_ar": "حديقة الأمير فهد الفيصل الفرحان",
+    "name_en": "Prince Fahd Al Faisal Al Farhan Park",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "يومياً 3:30 م حتى منتصف الليل",
+    "district_ar": "الملز / شارع صلاح الدين",
+    "summary_ar": "من أقدم حدائق الرياض: برك ماء محاطة بالزهور، ممرات مظللة بالأشجار، أكواخ خشبية وألعاب أطفال — مجاناً.",
+    "status": "",
+    "station": "al-malaz",
+    "station_ar": "الملز",
+    "station_en": "Al Malaz",
+    "station_lines": "3",
+    "exit": "",
+    "walk_m": 1089,
+    "walk_min": 15,
+    "access": "walk",
+    "bus_routes": "11;922",
+    "coordinate_source": "approx",
+    "sources": "timeout-ar;timeout-en",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.665000%2C46.735000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.66028,46.744447&destination=24.665,46.735&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "al-rawdah-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7624689,
+     24.7224663
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "al-rawdah-park",
+    "name_ar": "منتزه الروضة (حديقة خزان الروضة)",
+    "name_en": "Al Rawdah Park",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "حي الروضة / شارع ابن شاهين",
+    "summary_ar": "منتزه مفتوح واسع بمنطقة لعب كبيرة ومسارات للدراجات والتزلج والجري؛ الدخول مجاني والألعاب بحسب الرغبة.",
+    "status": "",
+    "station": "khurais-road",
+    "station_ar": "طريق خريص",
+    "station_en": "Khurais Road",
+    "station_lines": "6",
+    "exit": "",
+    "walk_m": 4194,
+    "walk_min": 56,
+    "access": "bus",
+    "bus_routes": "940",
+    "coordinate_source": "osm",
+    "sources": "timeout-ar;timeout-en;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.722466%2C46.762469",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.740717,46.798813&destination=24.7224663,46.7624689&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "riyadh-zoo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7405,
+     24.667
+    ]
+   },
+   "properties": {
+    "marker-color": "#f0b429",
+    "marker-size": "medium",
+    "id": "riyadh-zoo",
+    "name_ar": "حديقة حيوان الرياض",
+    "name_en": "Riyadh Zoo",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "low",
+    "cost_ar": "رسوم رمزية (أقل من 20 ريال)",
+    "price_ar": "نحو 10–20 ريال (يشمل أحياناً لعبة مجانية)",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "الملز",
+    "summary_ar": "حديقة حيوان عائلية بجولات قوارب حول مجسم المملكة وألعاب ومسرح للأطفال؛ تذكرة اقتصادية.",
+    "status": "",
+    "station": "al-malaz",
+    "station_ar": "الملز",
+    "station_en": "Al Malaz",
+    "station_lines": "3",
+    "exit": "",
+    "walk_m": 847,
+    "walk_min": 11,
+    "access": "walk",
+    "bus_routes": "10;922;924",
+    "coordinate_source": "repo",
+    "sources": "green-line-parks;metro-parks;repo;zoo-metro",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.667000%2C46.740500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.66028,46.744447&destination=24.667,46.7405&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wadi-namar",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6789089,
+     24.57146
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "wadi-namar",
+    "name_ar": "وادي نمار وشلال البحيرة",
+    "name_en": "Wadi Namar & Waterfall Lake",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح 24 ساعة",
+    "district_ar": "نمار / جنوب غرب الرياض",
+    "summary_ar": "شلال طبيعي وبحيرة للبط والأسماك بين النخيل، مع كورنيش للمشي — نزهة مجانية وهادئة على مدار الساعة.",
+    "status": "",
+    "station": "dhahrat-al-badiah",
+    "station_ar": "ظهرة البديعة",
+    "station_en": "Dhahrat Al Badiah",
+    "station_lines": "3",
+    "exit": "",
+    "walk_m": 4673,
+    "walk_min": 62,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "osm",
+    "sources": "timeout-ar;timeout-en;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.571460%2C46.678909",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.606738,46.653789&destination=24.57146,46.6789089&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wadi-hanifa",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5787662,
+     24.7290756
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "wadi-hanifa",
+    "name_ar": "وادي حنيفة ومسارات المشي",
+    "name_en": "Wadi Hanifah Walking Trails",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح 24 ساعة",
+    "district_ar": "الدرعية / المصانع",
+    "summary_ar": "47 كم من مسارات المشي بين ست حدائق ومقاعد استراحة وبحيرات؛ التجول والمشي مجاني بالكامل.",
+    "status": "",
+    "station": "king-saud-university",
+    "station_ar": "جامعة الملك سعود",
+    "station_en": "King Saud University",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 5426,
+    "walk_min": 72,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "osm",
+    "sources": "timeout-ar;timeout-en;metro-parks;nominatim;wadi-hanifa-metro;diriyah-metro",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.729076%2C46.578766",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.710306,46.628357&destination=24.7290756,46.5787662&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wadi-hanifa-south",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.618,
+     24.568
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "wadi-hanifa-south",
+    "name_ar": "وادي حنيفة — الجزء الجنوبي (مسار المترو + الحافلة 660)",
+    "name_en": "Wadi Hanifah — southern trails (metro + bus 660)",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح 24 ساعة",
+    "district_ar": "المصانع / جنوب غرب الرياض",
+    "summary_ar": "الجزء الجنوبي من مسارات الوادي وحدائقه الست؛ يصل إليه المترو مع حافلة واحدة ضمن التذكرة نفسها.",
+    "status": "",
+    "station": "al-aziziah",
+    "station_ar": "العزيزية",
+    "station_en": "Al Aziziah",
+    "station_lines": "1",
+    "exit": "1",
+    "walk_m": 14610,
+    "walk_min": 195,
+    "access": "bus",
+    "bus_routes": "170;660",
+    "coordinate_source": "approx",
+    "sources": "wadi-hanifa-metro;timeout-ar;timeout-en",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.568000%2C46.618000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.587331,46.760904&destination=24.568,46.618&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "al-hair-lakes",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.93,
+     24.42
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "al-hair-lakes",
+    "name_ar": "منتزه وبحيرات الحاير",
+    "name_en": "Al Haeer Parks & Lakes",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح 24 ساعة",
+    "district_ar": "الحاير / جنوب الرياض",
+    "summary_ar": "مروج وشلالات وبحيرات للتنزه والجري وركوب الدراجات، ومكان مفضل لمراقبة النجوم ليلاً — مجاني تماماً.",
+    "status": "",
+    "station": "ad-dar-al-baida",
+    "station_ar": "الدار البيضاء",
+    "station_en": "Ad Dar Al Baida",
+    "station_lines": "1",
+    "exit": "",
+    "walk_m": 22007,
+    "walk_min": 293,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "timeout-ar;timeout-en",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.420000%2C46.930000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.560102,46.776391&destination=24.42,46.93&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "al-badiah-lake",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.65,
+     24.61
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "al-badiah-lake",
+    "name_ar": "بحيرة البديعة",
+    "name_en": "Al Badi'ah Lake",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "ظهرة البديعة",
+    "summary_ar": "مسطح مائي هادئ وجلسات للنزهات القصيرة داخل المدينة؛ الدخول مجاني.",
+    "status": "",
+    "station": "dhahrat-al-badiah",
+    "station_ar": "ظهرة البديعة",
+    "station_en": "Dhahrat Al Badiah",
+    "station_lines": "3",
+    "exit": "",
+    "walk_m": 528,
+    "walk_min": 7,
+    "access": "walk",
+    "bus_routes": "16;983",
+    "coordinate_source": "approx",
+    "sources": "rosnamah",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.610000%2C46.650000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.606738,46.653789&destination=24.61,46.65&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "king-salman-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.701,
+     24.7283
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "king-salman-park",
+    "name_ar": "حديقة الملك سلمان (قيد الإنشاء)",
+    "name_en": "King Salman Park (under construction)",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "راجع الموقع قبل الزيارة",
+    "district_ar": "مطار الرياض القديم / السليمانية",
+    "summary_ar": "أكبر مشروع حدائقي في المدينة (أكثر من 16 كم²) مع مجمع للفنون وبحيرات؛ المحطة تعمل والحديقة لم تُفتتح بعد.",
+    "status": "upcoming",
+    "station": "king-salman-park",
+    "station_ar": "حديقة الملك سلمان",
+    "station_en": "King Salman Park",
+    "station_lines": "5",
+    "exit": "1",
+    "walk_m": 5,
+    "walk_min": 1,
+    "access": "walk",
+    "bus_routes": "",
+    "coordinate_source": "repo",
+    "sources": "metro-parks;green-line-parks;repo",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.728300%2C46.701000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.728332,46.700959&destination=24.7283,46.701&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "roshn-front",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7333888,
+     24.8414353
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "roshn-front",
+    "name_ar": "واجهة روشن (واجهة الرياض سابقاً)",
+    "name_en": "Roshn Front",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "يومياً 10 ص–2 ص",
+    "district_ar": "قرطبة / طريق المطار",
+    "summary_ar": "واجهة حديثة بممرات مائية ومطاعم ومحال وعروض ترفيهية مجانية في الساحات؛ التجول لا يكلّف شيئاً.",
+    "status": "",
+    "station": "pnu-1",
+    "station_ar": "جامعة الأميرة نورة 1",
+    "station_en": "PNU 1",
+    "station_lines": "4",
+    "exit": "",
+    "walk_m": 1616,
+    "walk_min": 22,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "osm",
+    "sources": "timeout-ar;roshn-station;roshnfront;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.841435%2C46.733389",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.841688,46.71738&destination=24.8414353,46.7333888&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "u-walk",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6291879,
+     24.7381558
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "u-walk",
+    "name_ar": "يو ووك",
+    "name_en": "U Walk",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "السبت–الخميس 9:30 ص–12 م · الجمعة 1 م–1 ص",
+    "district_ar": "النخيل / طريق الأمير تركي بن عبدالعزيز الأول",
+    "summary_ar": "ممشى حضري مفتوح بطول 900 م بنافورة راقصة ومساحات جلوس؛ التجول مجاني والمطاعم والسينما اختيارية.",
+    "status": "",
+    "station": "king-saud-university",
+    "station_ar": "جامعة الملك سعود",
+    "station_en": "King Saud University",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 3098,
+    "walk_min": 41,
+    "access": "bus",
+    "bus_routes": "430",
+    "coordinate_source": "osm",
+    "sources": "timeout-ar;visitsaudi;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.738156%2C46.629188",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.710306,46.628357&destination=24.7381558,46.6291879&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "the-zone",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6481503,
+     24.7314346
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "the-zone",
+    "name_ar": "ذا زون",
+    "name_en": "The Zone",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "يومياً 7 ص–10 م",
+    "district_ar": "المحمدية / شارع التخصصي",
+    "summary_ar": "مجمع تسوق مفتوح تتوسطه أشجار ونباتات وممرات مشي؛ التجول والتصوير مجانيان.",
+    "status": "",
+    "station": "at-takhassussi",
+    "station_ar": "التخصصي",
+    "station_en": "At Takhassussi",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 1065,
+    "walk_min": 14,
+    "access": "walk",
+    "bus_routes": "430",
+    "coordinate_source": "osm",
+    "sources": "timeout-ar;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.731435%2C46.648150",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.723844,46.654579&destination=24.7314346,46.6481503&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "boulevard-city",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6044742,
+     24.7684171
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "boulevard-city",
+    "name_ar": "بوليفارد رياض سيتي",
+    "name_en": "Boulevard Riyadh City",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "موسم الرياض — راجع الموقع الرسمي للأوقات",
+    "district_ar": "حطين",
+    "summary_ar": "أكبر مناطق موسم الرياض: حدائق ونافورة راقصة وعروض شارع ومسيرات؛ الدخول إلى المنطقة مجاني وبعض الفعاليات مدفوعة.",
+    "status": "",
+    "station": "kafd",
+    "station_ar": "المركز المالي",
+    "station_en": "KAFD",
+    "station_lines": "1;4;6",
+    "exit": "",
+    "walk_m": 3891,
+    "walk_min": 52,
+    "access": "bus",
+    "bus_routes": "341",
+    "coordinate_source": "osm",
+    "sources": "timeout-en;timeout-ar;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.768417%2C46.604474",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.767874,46.643009&destination=24.7684171,46.6044742&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kafd-walk",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6407087,
+     24.7656964
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "kafd-walk",
+    "name_ar": "ممشى مركز الملك عبدالله المالي (كافد)",
+    "name_en": "KAFD Walkway",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "العقيق / المركز المالي",
+    "summary_ar": "ممشى حضري مجاني بين الأبراج الحديثة والجسور والمساحات المفتوحة، بإطلالة معمارية مميزة عند الغروب.",
+    "status": "",
+    "station": "kafd",
+    "station_ar": "المركز المالي",
+    "station_en": "KAFD",
+    "station_lines": "1;4;6",
+    "exit": "",
+    "walk_m": 336,
+    "walk_min": 4,
+    "access": "walk",
+    "bus_routes": "342",
+    "coordinate_source": "osm",
+    "sources": "rosnamah;nominatim;repo",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.765696%2C46.640709",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.767874,46.643009&destination=24.7656964,46.6407087&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sports-boulevard",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5868573,
+     24.755431
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "sports-boulevard",
+    "name_ar": "المسار الرياضي",
+    "name_en": "Sports Boulevard (Al Masar)",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "حطين / غرب الرياض",
+    "summary_ar": "مسار حضري للمشي وركوب الدراجات بمساحات عامة مفتوحة وحدائق على امتداد وادي حنيفة — مجاني لكل الأعمار.",
+    "status": "",
+    "station": "kafd",
+    "station_ar": "المركز المالي",
+    "station_en": "KAFD",
+    "station_lines": "1;4;6",
+    "exit": "",
+    "walk_m": 5836,
+    "walk_min": 78,
+    "access": "bus",
+    "bus_routes": "936",
+    "coordinate_source": "osm",
+    "sources": "rosnamah;nominatim;timeout-en;diriyah-metro;sports-grove;grove-whatson;all-riyadh-walks",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.755431%2C46.586857",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.767874,46.643009&destination=24.755431,46.5868573&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "haraj-bin-qasim",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.761,
+     24.575
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "haraj-bin-qasim",
+    "name_ar": "حراج بن قاسم",
+    "name_en": "Haraj Ibn Qasim Market",
+    "category": "budget",
+    "category_ar": "تسوق اقتصادي وتخفيضات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "نحو 6 ص–10 م يومياً",
+    "district_ar": "المصانع / طريق الحائر",
+    "summary_ar": "أشهر سوق للسلع الجديدة والمستعملة بأسعار زهيدة: أثاث، أجهزة، سجاد وملابس؛ الدخول مجاني والمساومة متوقعة.",
+    "status": "",
+    "station": "al-aziziah",
+    "station_ar": "العزيزية",
+    "station_en": "Al Aziziah",
+    "station_lines": "1",
+    "exit": "",
+    "walk_m": 1371,
+    "walk_min": 18,
+    "access": "bus",
+    "bus_routes": "963",
+    "coordinate_source": "repo",
+    "sources": "saudipedia;timeout-ar;repo",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.575000%2C46.761000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.587331,46.760904&destination=24.575,46.761&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "q-market-al-jazirah",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.79,
+     24.7528
+    ]
+   },
+   "properties": {
+    "marker-color": "#00ADE5",
+    "marker-size": "medium",
+    "id": "q-market-al-jazirah",
+    "name_ar": "كيو — فرع الجزيرة (مخرج 17)",
+    "name_en": "Q Market — Al Jazirah (Exit 17)",
+    "category": "budget",
+    "category_ar": "تسوق اقتصادي وتخفيضات",
+    "cost": "discount",
+    "cost_ar": "تخفيض / دخول مجاني مشروط",
+    "price_ar": "أسعار مخفّضة على البقالة والسلع الأساسية",
+    "hours_ar": "يومياً — راجع إعلانات الفرع",
+    "district_ar": "حي الجزيرة / الدائري الشرقي",
+    "summary_ar": "«أكبر صالة اقتصادية» افتُتحت في الرياض بأكثر من 10 آلاف م² وأقسام متعددة؛ عروض افتتاحية على مواد أساسية بأسعار هللات.",
+    "status": "",
+    "station": "al-andalus",
+    "station_ar": "الأندلس",
+    "station_en": "Al Andalus",
+    "station_lines": "6",
+    "exit": "",
+    "walk_m": 445,
+    "walk_min": 6,
+    "access": "walk",
+    "bus_routes": "944",
+    "coordinate_source": "approx",
+    "sources": "q-branches;q-market",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.752800%2C46.790000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.75678,46.79044&destination=24.7528,46.79&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "q-market-an-naseem",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.84,
+     24.7078
+    ]
+   },
+   "properties": {
+    "marker-color": "#00ADE5",
+    "marker-size": "medium",
+    "id": "q-market-an-naseem",
+    "name_ar": "كيو — فرع النسيم (شارع حسان بن ثابت)",
+    "name_en": "Q Market — An Naseem (Hassan Bin Thabit St)",
+    "category": "budget",
+    "category_ar": "تسوق اقتصادي وتخفيضات",
+    "cost": "discount",
+    "cost_ar": "تخفيض / دخول مجاني مشروط",
+    "price_ar": "أسعار مخفّضة على البقالة والسلع الأساسية",
+    "hours_ar": "يومياً — راجع إعلانات الفرع",
+    "district_ar": "النسيم / شرق الرياض",
+    "summary_ar": "الفرع الثاني لـ«كيو» في الرياض بمساحة تقارب 7 آلاف م²، بأسعار جملة مخفّضة على المواد الغذائية والمنزلية.",
+    "status": "",
+    "station": "hassan-bin-thabit-street",
+    "station_ar": "شارع حسان بن ثابت",
+    "station_en": "Hassan Bin Thabit Street",
+    "station_lines": "3",
+    "exit": "",
+    "walk_m": 942,
+    "walk_min": 13,
+    "access": "walk",
+    "bus_routes": "955;957",
+    "coordinate_source": "approx",
+    "sources": "q-branches;q-market",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.707800%2C46.840000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.712787,46.847537&destination=24.7078,46.84&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "the-grove",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5988,
+     24.7605
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "the-grove",
+    "name_ar": "ذا قروڤ — المسار الرياضي",
+    "name_en": "The Grove — Sports Boulevard",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "حطين / طريق الأمير محمد بن سلمان",
+    "summary_ar": "وجهة حضرية مفتوحة افتُتحت في ديسمبر 2025 بطول 1.2 كم: مسطحات مائية وخضراء، مسارات مشي ودراجات، ملاعب أطفال وفعاليات مجانية.",
+    "status": "open",
+    "station": "kafd",
+    "station_ar": "المركز المالي",
+    "station_en": "KAFD",
+    "station_lines": "1;4;6",
+    "exit": "",
+    "walk_m": 4538,
+    "walk_min": 61,
+    "access": "bus",
+    "bus_routes": "341",
+    "coordinate_source": "approx",
+    "sources": "sports-grove;grove-whatson;all-riyadh-walks",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.760500%2C46.598800",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.767874,46.643009&destination=24.7605,46.5988&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "afandar-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7355,
+     24.8422
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "afandar-park",
+    "name_ar": "حديقة أفندار — واجهة روشن",
+    "name_en": "Afandar Park — Roshn Front",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "قرطبة / واجهة روشن",
+    "summary_ar": "حديقة حديثة داخل واجهة روشن بمساحات خضراء وجلسات عائلية مجانية؛ تصلها الحافلات الترددية من محطة جامعة الأميرة نورة 1.",
+    "status": "open",
+    "station": "pnu-1",
+    "station_ar": "جامعة الأميرة نورة 1",
+    "station_en": "PNU 1",
+    "station_lines": "4",
+    "exit": "",
+    "walk_m": 1829,
+    "walk_min": 24,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "rosnamah;roshn-station;roshnfront",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.842200%2C46.735500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.841688,46.71738&destination=24.8422,46.7355&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "laysen-valley",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6205,
+     24.6955
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "laysen-valley",
+    "name_ar": "ممشى ليسن فالي",
+    "name_en": "Laysen Valley Walk",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "يومياً 8 ص–2 ص",
+    "district_ar": "أم الحمام الغربي / مقابل حي السفارات",
+    "summary_ar": "واجهة حضرية بطابع سلماني تمتد 1.2 كم على طريق الملك خالد: حدائق وممرات مشي ومسطحات مائية ومطاعم؛ التجول مجاناً.",
+    "status": "open",
+    "station": "king-saud-university",
+    "station_ar": "جامعة الملك سعود",
+    "station_en": "King Saud University",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 1828,
+    "walk_min": 24,
+    "access": "bus",
+    "bus_routes": "341;680",
+    "coordinate_source": "approx",
+    "sources": "laysen-valley;all-riyadh-walks;mosafeir-walk",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.695500%2C46.620500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.710306,46.628357&destination=24.6955,46.6205&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "diplomatic-quarter-walk",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6251452,
+     24.6771034
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "diplomatic-quarter-walk",
+    "name_ar": "ممشى حي السفارات",
+    "name_en": "Diplomatic Quarter Walk",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "حي السفارات",
+    "summary_ar": "مسارات مشي مظللة بين حدائق ومسطحات خضراء هادئة، مفتوحة طوال اليوم ومجانية بالكامل.",
+    "status": "open",
+    "station": "king-saud-university",
+    "station_ar": "جامعة الملك سعود",
+    "station_en": "King Saud University",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 3706,
+    "walk_min": 49,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "osm",
+    "sources": "addresstravel-free;mosafeir-walk;nominatim",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.677103%2C46.625145",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.710306,46.628357&destination=24.6771034,46.6251452&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tahlia-walk",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6785,
+     24.693
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "tahlia-walk",
+    "name_ar": "ممشى التحلية (شارع الأمير محمد بن عبدالعزيز)",
+    "name_en": "Tahlia Street Walk",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "العليا / التحلية",
+    "summary_ar": "واجهة حضرية للمشي وسط المقاهي والمطاعم؛ الأرصفة والساحات العامة مجانية والإنفاق اختياري.",
+    "status": "open",
+    "station": "al-urubah",
+    "station_ar": "العروبة",
+    "station_en": "Al Urubah",
+    "station_lines": "1",
+    "exit": "",
+    "walk_m": 2354,
+    "walk_min": 31,
+    "access": "bus",
+    "bus_routes": "8;181",
+    "coordinate_source": "approx",
+    "sources": "mosafeir-walk;addresstravel-free;all-riyadh-walks",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.693000%2C46.678500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.713921,46.674953&destination=24.693,46.6785&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "prince-turki-walk",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.633,
+     24.7445
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "prince-turki-walk",
+    "name_ar": "ممشى طريق الأمير تركي الأول",
+    "name_en": "Prince Turki Al Awal Road Walk",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "النخيل / طريق الأمير تركي الأول",
+    "summary_ar": "ممشى واسع بجلسات عائلية وأكشاك موسمية قرب يو ووك؛ المساحة العامة مجانية ومناسبة للمشي والرياضة.",
+    "status": "open",
+    "station": "al-murooj",
+    "station_ar": "المروج",
+    "station_en": "Al Murooj",
+    "station_lines": "1",
+    "exit": "",
+    "walk_m": 2437,
+    "walk_min": 32,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "addresstravel-free;visitsaudi",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.744500%2C46.633000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.754529,46.654453&destination=24.7445,46.633&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "qasr-al-hokm-plazas",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7145,
+     24.6295
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "qasr-al-hokm-plazas",
+    "name_ar": "ساحات قصر الحكم وممشى الديرة",
+    "name_en": "Qasr Al Hokm Plazas & Deera Walk",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "الديرة / قصر الحكم",
+    "summary_ar": "ساحات وممرات مشي مفتوحة في قلب الرياض القديمة تربط قصر الحكم والمصمك وسوق الزل؛ جولة تراثية مجانية.",
+    "status": "open",
+    "station": "qasr-al-hokm",
+    "station_ar": "قصر الحكم",
+    "station_en": "Qasr Al Hokm",
+    "station_lines": "1;3",
+    "exit": "1",
+    "walk_m": 169,
+    "walk_min": 2,
+    "access": "walk",
+    "bus_routes": "7;170",
+    "coordinate_source": "approx",
+    "sources": "walking-tour;rosnamah;repo",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.629500%2C46.714500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.628853,46.716015&destination=24.6295,46.7145&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kfmc-walk",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7055,
+     24.6725
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "kfmc-walk",
+    "name_ar": "ممشى مدينة الملك فهد الطبية",
+    "name_en": "King Fahad Medical City Walk",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً — يزدحم بعد المغرب",
+    "district_ar": "السليمانية",
+    "summary_ar": "ممشى دائري بطول نحو 3.35 كم يحيط بالمدينة الطبية؛ مجاني ومناسب للمشي والجري الخفيف مساءً.",
+    "status": "open",
+    "station": "al-murabba",
+    "station_ar": "المربع",
+    "station_en": "Al Murabba",
+    "station_lines": "1",
+    "exit": "",
+    "walk_m": 902,
+    "walk_min": 12,
+    "access": "walk",
+    "bus_routes": "9",
+    "coordinate_source": "approx",
+    "sources": "addresstravel-free;mosafeir-walk",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.672500%2C46.705500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.664925,46.702307&destination=24.6725,46.7055&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zallal-diriyah",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5755,
+     24.7355
+    ]
+   },
+   "properties": {
+    "marker-color": "#00ADE5",
+    "marker-size": "medium",
+    "id": "zallal-diriyah",
+    "name_ar": "مجمع الزلال — الدرعية",
+    "name_en": "Zallal Complex — Diriyah",
+    "category": "waterfront",
+    "category_ar": "واجهات ومماشٍ",
+    "cost": "discount",
+    "cost_ar": "تخفيض / دخول مجاني مشروط",
+    "price_ar": "التجول مجاني · المطاعم مدفوعة",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "البجيري / الدرعية",
+    "summary_ar": "وجهة مفتوحة بعمارة نجدية وشوارع للمشاة فوق مواقف البجيري؛ الدخول والتصوير مجانيان وبعض أيام السبت تشمل خدمات مجانية.",
+    "status": "open",
+    "station": "king-saud-university",
+    "station_ar": "جامعة الملك سعود",
+    "station_en": "King Saud University",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 6029,
+    "walk_min": 80,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "rosnamah;timeout-best-2026;zallal-guide;diriyah-saturday",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.735500%2C46.575500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.710306,46.628357&destination=24.7355,46.5755&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "samhaniyah-diriyah",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5705,
+     24.7385
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "samhaniyah-diriyah",
+    "name_ar": "شارع السمحانية — الدرعية",
+    "name_en": "As Samhaniyah — Diriyah",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "الدرعية",
+    "summary_ar": "امتداد طبيعي مفتوح وجلسات خارجية هادئة تعكس روح الدرعية القديمة؛ التجول مجاني.",
+    "status": "open",
+    "station": "king-saud-university",
+    "station_ar": "جامعة الملك سعود",
+    "station_en": "King Saud University",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 6632,
+    "walk_min": 88,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "rosnamah;diriyah-saturday",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.738500%2C46.570500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.710306,46.628357&destination=24.7385,46.5705&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "dhuwayhirah-park",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5685,
+     24.7405
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "dhuwayhirah-park",
+    "name_ar": "حديقة الظويهرة — الدرعية",
+    "name_en": "Adh Dhuwayhirah Park — Diriyah",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "الدرعية",
+    "summary_ar": "حديقة مفتوحة بمساحات خضراء وإطلالات هادئة، مناسبة للمشي العائلي والتصوير وقت الغروب.",
+    "status": "open",
+    "station": "king-saud-university",
+    "station_ar": "جامعة الملك سعود",
+    "station_en": "King Saud University",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 6915,
+    "walk_min": 92,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "rosnamah",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.740500%2C46.568500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.710306,46.628357&destination=24.7405,46.5685&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "al-asha-dakka",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5735,
+     24.7365
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "al-asha-dakka",
+    "name_ar": "دكة شارع الأعشى — الدرعية",
+    "name_en": "Al A'sha Street Dakka — Diriyah",
+    "category": "heritage",
+    "category_ar": "تراث وتاريخ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "الدرعية",
+    "summary_ar": "ممر ثقافي يعكس أجواء الشارع التاريخي والعمارة النجدية؛ التجول والتعرّف على المكان مجاني.",
+    "status": "open",
+    "station": "king-saud-university",
+    "station_ar": "جامعة الملك سعود",
+    "station_en": "King Saud University",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 6260,
+    "walk_min": 83,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "rosnamah",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.736500%2C46.573500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.710306,46.628357&destination=24.7365,46.5735&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "summer-deera",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7135,
+     24.629
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "summer-deera",
+    "name_ar": "صيف الديرة — ساحة التعمير",
+    "name_en": "Summer in Deera — At Ta'mir Square",
+    "category": "heritage",
+    "category_ar": "تراث وتاريخ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "فعالية موسمية صيفية",
+    "district_ar": "الديرة / ساحة التعمير",
+    "summary_ar": "فعالية موسمية مجانية في قلب الرياض بعروض ثقافية وشعبية تعكس تاريخ المدينة.",
+    "status": "seasonal",
+    "station": "qasr-al-hokm",
+    "station_ar": "قصر الحكم",
+    "station_en": "Qasr Al Hokm",
+    "station_lines": "1;3",
+    "exit": "",
+    "walk_m": 255,
+    "walk_min": 3,
+    "access": "walk",
+    "bus_routes": "170",
+    "coordinate_source": "approx",
+    "sources": "rosnamah;repo",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.629000%2C46.713500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.628853,46.716015&destination=24.629,46.7135&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bait-issa-village",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5745,
+     24.6695
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "bait-issa-village",
+    "name_ar": "قرية بيت عيسى — عرقة القديمة",
+    "name_en": "Bait Issa Village — Old Irqah",
+    "category": "heritage",
+    "category_ar": "تراث وتاريخ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "عرقة القديمة",
+    "summary_ar": "وجهة تراثية بنمط الحياة النجدية القديمة؛ مناسبة للتصوير والتجول المجاني.",
+    "status": "open",
+    "station": "king-saud-university",
+    "station_ar": "جامعة الملك سعود",
+    "station_en": "King Saud University",
+    "station_lines": "2",
+    "exit": "",
+    "walk_m": 7085,
+    "walk_min": 94,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "rosnamah",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.669500%2C46.574500",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.710306,46.628357&destination=24.6695,46.5745&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "takiyat-al-ammariyah",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.521,
+     24.812
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "takiyat-al-ammariyah",
+    "name_ar": "تكية العمارية",
+    "name_en": "Takiyat Al Ammariyah",
+    "category": "heritage",
+    "category_ar": "تراث وتاريخ",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "العمارية",
+    "summary_ar": "جلسات شعبية مفتوحة وبسيطة في أجواء ريفية هادئة، خاصة في المساء؛ التجول مجاني.",
+    "status": "open",
+    "station": "sab-bank",
+    "station_ar": "بنك الأول",
+    "station_en": "SAB Bank",
+    "station_lines": "1",
+    "exit": "",
+    "walk_m": 9859,
+    "walk_min": 131,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "rosnamah",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.812000%2C46.521000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.829492,46.616769&destination=24.812,46.521&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "dorat-najd",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.512,
+     24.825
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "dorat-najd",
+    "name_ar": "محيط منتجع درة نجد",
+    "name_en": "Dorat Najd surroundings",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "العمارية",
+    "summary_ar": "طبيعة ريفية مفتوحة حول المنتجع؛ التجول في المحيط والتصوير مجاني، والمرافق الداخلية مدفوعة.",
+    "status": "open",
+    "station": "sab-bank",
+    "station_ar": "بنك الأول",
+    "station_en": "SAB Bank",
+    "station_lines": "1",
+    "exit": "",
+    "walk_m": 10585,
+    "walk_min": 141,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "rosnamah",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.825000%2C46.512000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.829492,46.616769&destination=24.825,46.512&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "amazonia-nursery",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.531,
+     24.806
+    ]
+   },
+   "properties": {
+    "marker-color": "#22c07a",
+    "marker-size": "medium",
+    "id": "amazonia-nursery",
+    "name_ar": "مشتل أمازونيا — العمارية",
+    "name_en": "Amazonia Nursery — Al Ammariyah",
+    "category": "park",
+    "category_ar": "حدائق ومنتزهات",
+    "cost": "free",
+    "cost_ar": "مجاني تماماً",
+    "price_ar": "مجاني",
+    "hours_ar": "مفتوح يومياً",
+    "district_ar": "العمارية",
+    "summary_ar": "مشهد نباتي هادئ للتجول بين الأشجار والنباتات والتعرّف على أنواعها مجاناً.",
+    "status": "open",
+    "station": "sab-bank",
+    "station_ar": "بنك الأول",
+    "station_en": "SAB Bank",
+    "station_lines": "1",
+    "exit": "",
+    "walk_m": 9042,
+    "walk_min": 121,
+    "access": "bus",
+    "bus_routes": "",
+    "coordinate_source": "approx",
+    "sources": "rosnamah",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.806000%2C46.531000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.829492,46.616769&destination=24.806,46.531&travelmode=walking"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "discount-halls-riyadh",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.79,
+     24.7528
+    ]
+   },
+   "properties": {
+    "marker-color": "#00ADE5",
+    "marker-size": "medium",
+    "id": "discount-halls-riyadh",
+    "name_ar": "الصالات الاقتصادية في الرياض (كيو والمنافسون)",
+    "name_en": "Riyadh discount halls (Q Market & peers)",
+    "category": "budget",
+    "category_ar": "تسوق اقتصادي وتخفيضات",
+    "cost": "discount",
+    "cost_ar": "تخفيض / دخول مجاني مشروط",
+    "price_ar": "أسعار مخفّضة على السلع الأساسية",
+    "hours_ar": "حسب الفرع — راجع إعلانات العروض",
+    "district_ar": "الجزيرة / النسيم / الشفا / العزيزية",
+    "summary_ar": "ملف يوضح المقصود بـ«الصالة الاقتصادية»: علامة تجارية تأسست في جدة، بينما تغطيات الرياض تذكر «كيو» بفروع الجزيرة والنسيم وفروع توصيل في الشفا والعزيزية. لم نتحقق من فرع مستقل للصالة الاقتصادية بالرياض.",
+    "status": "open",
+    "station": "al-andalus",
+    "station_ar": "الأندلس",
+    "station_en": "Al Andalus",
+    "station_lines": "6",
+    "exit": "",
+    "walk_m": 445,
+    "walk_min": 6,
+    "access": "walk",
+    "bus_routes": "944",
+    "coordinate_source": "approx",
+    "sources": "q-branches;q-market;discount-halls",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=24.752800%2C46.790000",
+    "walking_directions": "https://www.google.com/maps/dir/?api=1&origin=24.75678,46.79044&destination=24.7528,46.79&travelmode=walking"
+   }
+  }
+ ]
+}

@@ -45,7 +45,7 @@ test('the transport page is linked from the metro app and cached by the service 
   assert.ok(home.includes('class="bus-teaser"'), 'home page advertises the full network');
   const worker = read('web/sw.js');
   assert.ok(worker.includes("'./transport.html'"), 'offline shell includes the page');
-  assert.match(worker, /rm-v7/);
+  assert.match(worker, /rm-v8/);
 });
 
 const { bootTransport, skip } = require('./transport-dom');

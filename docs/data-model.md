@@ -53,6 +53,26 @@
 
 كل عنصر: `id` (slug)، `name{ar,en}`، `aliases{ar[],en[]}` اختياري، `category` (من `categories`)، `lat`/`lng` (تقريبية — `approx: true`)، و`station` اختياري لتثبيت محطة محددة. عند البناء تُحسب أقرب 3 محطات ومسافة/زمن المشي (`walkingKmh` من `config.json`) وتُدمج في `network.places`، وتُصدَّر إلى `dist/riyadh-metro-places.{geojson,csv}` ومجلد «أماكن ووجهات» في KML.
 
+## `free-destinations.json` — الوجهات المجانية والاقتصادية
+
+ملف تحريري مستقل عن `places.json` لأنه يحمل حقولاً لا يحتاجها مخطّط الرحلات (التكلفة، السعر، الأوقات، العروض، المصادر، ملاحظات الوصول بالحافلة). البنية:
+
+- `destinations[]`: لكل وجهة `id` (slug)، `name{ar,en}`، `category` (من `categories`)، `cost` (`free` / `low` / `discount`)، `price{ar,en}`، `hours{ar,en}`، `district{ar,en}`، `summary{ar,en}`، `lat`/`lng`، `approx`، `coordinateSource` (`osm` / `repo` / `approx`)، `sources[]` (معرفات من `sources[]`)، واختيارياً `station` لتثبيت محطة وردت في المصدر، `exit`، `busRoutesHint[]`، `busNote{ar,en}`، `walkNote{ar,en}`، `offer`، `tip`، `aliases`، `status` (`open` / `seasonal` / `upcoming`)، `subSites{ar[],en[]}` و`waterfront: true`.
+- `waterfrontIndex[]`: **فهرس صريح لكل الواجهات والمماشي والكورنيشات** التي وردت في البحث، مع `kind` (`free` / `low` / `conditional` / `paid` / `seasonal` / `upcoming`) و`destinationId` يربطها ببطاقة كاملة إن كانت مؤهلة. الوجهات المدفوعة والموسمية وقيد الإنشاء مذكورة هنا بوضوح بدل إخفائها أو وصفها خطأً بالمجانية.
+- `categories` و`costLevels`: أسماء وأيقونات ثنائية اللغة. `transitNotes`: قواعد التذاكر والخصم مع `sources[]`. `sources[]`: سجل بـ43 مرجعاً لكل منها `id` و`title{ar,en}` و`url` و`kind` و`checked`.
+
+عند `npm run build` يُقرأ الملف في `scripts/build.js`، ويُتحقق منه في `src/node/destinations.js`، ثم تُحلّ كل وجهة مقابل `RMNetwork.nearestStations` وسجل مواقف/مسارات الحافلات:
+
+| الحقل المولَّد | المعنى |
+|---|---|
+| `station`, `stationName`, `stationLines`, `exit` | أقرب محطة (أو المحطة المثبّتة في المصدر) ومساراتها |
+| `walkM`, `walkMinutes` | مسافة مستقيمة وزمن مشي تقديري على `walkingKmh = 4.5` |
+| `access` | `walk` عند ≤ 1,200 م (~16 دقيقة)، وإلا `bus` مع ملاحظة وصول صريحة |
+| `busStops[]`, `busRoutes[]` | مواقف حافلات عاملة ضمن 900 م وأرقام المسارات التي تخدمها، إضافة إلى `busRoutesHint[]` من المصادر |
+| `mapsUrl`, `walkUrl` | رابط الموقع واتجاهات المشي من المحطة |
+
+المخرجات: `dist/riyadh-free-destinations.{json,csv,geojson}` و`web/data/destinations-data.{js,json}` (حزمة `window.RIYADH_DESTINATIONS` التي تقرأها `web/destinations.js`). لا تُحرَّر هذه الملفات يدوياً. `src/node/destinations.js` يولّد أيضاً إحصاءات `stats` وفهرس الواجهات داخل الحزمة نفسها.
+
 ## `schematic.json` — المخطط التخطيطي
 
 - `unit` حجم خلية الشبكة بالبكسل، `bounds` حدود اللوحة بوحدات الشبكة.
