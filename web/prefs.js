@@ -72,4 +72,25 @@
       }
     });
   }
+
+  /* ──────────────────────────────────────────────────────────────────────
+     An older service worker can serve a cached HTML shell and hide a whole
+     redesign. Ask for an update immediately on every page load; when the new
+     worker takes control, reload exactly once for returning visitors.
+     ────────────────────────────────────────────────────────────────────── */
+  if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+    var hadController = !!navigator.serviceWorker.controller;
+    try {
+      navigator.serviceWorker.getRegistration().then(function (reg) { if (reg) reg.update(); });
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        if (!hadController) return;             // first-ever install: no need to reload
+        try {
+          if (sessionStorage.getItem('rm.sw.swapped')) return;
+          sessionStorage.setItem('rm.sw.swapped', '1');
+        } catch (e) { /* storage blocked — the reload below is still safe once */ }
+        hadController = false;                  // guard against a second reload
+        location.reload();
+      });
+    } catch (e) { /* service workers are an optional enhancement */ }
+  }
 })();

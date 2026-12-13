@@ -24,7 +24,7 @@ test('the transport page ships the map, the four workspaces and the data downloa
     'id="pt-layers"', 'id="pt-legend"', 'id="pt-data-grid"', 'id="pt-stats"', 'id="pt-facts"',
     'data/transit-data.js', 'lib/transit.js', 'lib/links.js', 'transport.js'
   ]) assert.ok(page.includes(marker), `missing element ${marker}`);
-  assert.match(page, /<html lang="ar" dir="rtl">/, 'Arabic-first document');
+  assert.match(page, /<html lang="ar" dir="rtl" data-design="modern">/, 'Arabic-first document');
   assert.match(page, /viewport-fit=cover/, 'mobile safe areas');
 });
 
@@ -45,7 +45,7 @@ test('the transport page is linked from the metro app and cached by the service 
   assert.ok(home.includes('class="bus-teaser"'), 'home page advertises the full network');
   const worker = read('web/sw.js');
   assert.ok(worker.includes("'./transport.html'"), 'offline shell includes the page');
-  assert.match(worker, /rm-v9/);
+  assert.match(worker, /rm-v10/);
 });
 
 const { bootTransport, skip } = require('./transport-dom');

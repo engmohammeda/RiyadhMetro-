@@ -127,7 +127,7 @@ test('the catalogue page exposes the directory, the waterfront index and downloa
     'id="dest-index-table"', 'id="dest-source-list"', 'data/destinations-data.js', 'destinations.js']) {
     assert.ok(page.includes(marker), `missing ${marker}`);
   }
-  assert.match(page, /<html lang="ar" dir="rtl">/, 'Arabic-first document');
+  assert.match(page, /<html lang="ar" dir="rtl" data-design="modern">/, 'Arabic-first document');
   for (const f of ['riyadh-free-destinations.csv', 'riyadh-free-destinations.geojson', 'riyadh-free-destinations.json']) {
     assert.ok(page.includes(f), `${f} is downloadable`);
   }
