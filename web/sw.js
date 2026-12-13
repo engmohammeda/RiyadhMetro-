@@ -1,9 +1,9 @@
 /* Riyadh Metro Navigator — service worker (offline app shell).
  * Map tiles are intentionally NOT cached (tile-provider usage policies); everything else works offline. */
-var VERSION = 'rm-v7';
+var VERSION = 'rm-v8';
 var SHELL = [
-  './', './index.html', './transport.html', './google-maps.html', './styles.css', './transport.css',
-  './app.js', './transport.js', './i18n.js', './hero.js', './manifest.webmanifest',
+  './', './index.html', './transport.html', './destinations.html', './google-maps.html', './styles.css', './transport.css', './destinations.css',
+  './app.js', './transport.js', './destinations.js', './i18n.js', './hero.js', './manifest.webmanifest',
   './vendor/fonts/fonts.css',
   // every face fonts.css declares — the app must not fall back offline
   './vendor/fonts/files/ibm-plex-sans-arabic-arabic-400-normal.woff2',
@@ -12,7 +12,7 @@ var SHELL = [
   './vendor/fonts/files/ibm-plex-sans-arabic-latin-400-normal.woff2',
   './vendor/fonts/files/ibm-plex-sans-arabic-latin-600-normal.woff2',
   './vendor/fonts/files/ibm-plex-sans-arabic-latin-700-normal.woff2',
-  './data/metro-data.js', './data/transit-data.js',
+  './data/metro-data.js', './data/transit-data.js', './data/destinations-data.js',
   './lib/geo.js', './lib/network.js', './lib/router.js', './lib/links.js', './lib/kml.js', './lib/geojson.js', './lib/schematic.js', './lib/service.js', './lib/live.js', './lib/transit.js',
   './vendor/leaflet/leaflet.js', './vendor/leaflet/leaflet.css',
   './vendor/leaflet/images/marker-icon.png', './vendor/leaflet/images/marker-shadow.png', './vendor/leaflet/images/layers.png',
