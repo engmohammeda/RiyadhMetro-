@@ -33,7 +33,7 @@ test('landing page ships the hero, the live planner, the network workspace and t
     'id="project-story"', 'id="btn-top"'
   ]) assert.ok(page.includes(marker), `missing landing/app element ${marker}`);
   assert.match(page, /schema\.org/, 'structured data present');
-  assert.match(page, /<html lang="ar" dir="rtl">/, 'Arabic-first document');
+  assert.match(page, /<html lang="ar" dir="rtl" data-design="modern">/, 'Arabic-first document');
 });
 
 test('the hero planner is the only trip form: one source of state, no duplicated fields', () => {
@@ -72,7 +72,9 @@ test('all eight interface languages cover the redesign copy', () => {
   const { I18N, LANGS } = require('../web/i18n.js');
   const newKeys = ['hero.title1', 'hero.title2', 'hero.description', 'hero.tapHint', 'hero.railStations',
     'linesShowcase.title1', 'guideShowcase.title1', 'dataShowcase.title1', 'metric.places', 'top.back',
-    'nav.free', 'freeTeaser.title1', 'freeTeaser.desc', 'freeTeaser.cta', 'freeTeaser.sources'];
+    'nav.free', 'nav.more', 'freeTeaser.title1', 'freeTeaser.desc', 'freeTeaser.cta', 'freeTeaser.sources',
+    'quick.eyebrow', 'quick.title', 'quick.desc', 'quick.planDesc', 'quick.linesDesc',
+    'quick.busDesc', 'quick.freeDesc', 'quick.dockAria'];
   Object.keys(LANGS).forEach(lang => {
     const missing = newKeys.filter(k => !I18N[lang][k]);
     assert.deepEqual(missing, [], `${lang} is missing: ${missing.join(', ')}`);
@@ -138,7 +140,7 @@ test('fonts are self-hosted so the interface renders identically offline', () =>
 
 test('PWA shell is versioned and caches the new modules and fonts', () => {
   const worker = read('web/sw.js');
-  assert.match(worker, /var VERSION = 'rm-v8'/, 'cache version bumped for the free-destinations release');
+  assert.match(worker, /var VERSION = 'rm-v10'/, 'cache version bumped for the free-destinations release');
   for (const asset of ["'./i18n.js'", "'./hero.js'", "'./lib/live.js'", "'./vendor/fonts/fonts.css'",
     "'./transport.html'", "'./transport.js'", "'./transport.css'", "'./lib/transit.js'", "'./data/transit-data.js'"]) {
     assert.ok(worker.includes(asset), `${asset} cached for offline use`);

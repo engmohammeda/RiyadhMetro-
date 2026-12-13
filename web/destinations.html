@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-design="modern">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#07100d">
+  <meta name="theme-color" content="#f2f0e9">
   <meta name="color-scheme" content="dark light">
   <meta name="description" content="دليل الوجهات المجانية والاقتصادية في الرياض على مسار مترو الرياض وحافلاتها: مكتبات، حدائق، متاحف، واجهات، علم وتراث، وأسواق التخفيضات — مع أقرب محطة ومسافة المشي وخطوط الحافلات ومصادر كل معلومة.">
   <title>الوجهات المجانية والاقتصادية على مترو الرياض | Riyadh Metro</title>
@@ -24,6 +24,8 @@
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Dataset","name":"Free and budget-friendly destinations near Riyadh Metro","alternateName":"الوجهات المجانية والاقتصادية قرب مترو الرياض","description":"A curated, sourced catalogue of free and low-cost destinations in Riyadh resolved to the nearest metro station, walking time and Riyadh Bus routes.","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"inLanguage":["ar","en"]}
   </script>
+  <link rel="stylesheet" href="modern.css">
+  <script src="prefs.js"></script>
 </head>
 <body class="dest-page">
   <a class="skip-link" href="#dest-content" data-d18n="skip">تخطَّ إلى الدليل</a>
@@ -55,6 +57,15 @@
       </nav>
 
       <div class="top-actions">
+        <details class="pref-menu">
+          <summary aria-label="إعدادات العرض / Display settings" title="إعدادات العرض / Display settings">⚙️ <span class="pref-label">العرض</span></summary>
+          <div class="pref-panel" role="group" aria-label="إعدادات العرض / Display settings">
+            <button type="button" data-pref="text" aria-pressed="false" title="خط أكبر / Larger text">🔠 <span>خط أكبر<span class="pref-en" lang="en">Larger text</span></span></button>
+            <button type="button" data-pref="contrast" aria-pressed="false" title="تباين عالٍ / High contrast">◐ <span>تباين عالٍ<span class="pref-en" lang="en">High contrast</span></span></button>
+            <button type="button" data-pref="motion" aria-pressed="false" title="حركة أقل / Reduce motion">✋ <span>حركة أقل<span class="pref-en" lang="en">Reduce motion</span></span></button>
+            <button type="button" data-pref="reset" class="pref-reset" title="إعادة الضبط / Reset">↺ <span>إعادة الضبط<span class="pref-en" lang="en">Reset</span></span></button>
+          </div>
+        </details>
         <button id="btn-theme" type="button" title="الوضع الداكن" aria-label="تغيير المظهر">🌙</button>
         <label class="sr-only" for="lang-select" data-d18n="lang.label">لغة الواجهة</label>
         <select id="lang-select" aria-label="لغة الواجهة">
@@ -203,5 +214,12 @@
   <script src="vendor/leaflet/leaflet.js"></script>
   <script src="data/destinations-data.js"></script>
   <script src="destinations.js"></script>
+  <nav class="mobile-dock" aria-label="التنقل السريع" data-d18n-aria-label="dock.aria">
+    <a href="index.html#network-workspace"><span aria-hidden="true">🧭</span><small data-d18n="dock.plan">خطّط رحلتك</small></a>
+    <a href="index.html#lines"><span aria-hidden="true">🚇</span><small data-d18n="dock.lines">المسارات</small></a>
+    <a href="transport.html"><span aria-hidden="true">🚌</span><small data-d18n="dock.bus">الحافلات</small></a>
+    <a href="#dest-directory" aria-current="page"><span aria-hidden="true">🎟️</span><small data-d18n="dock.free">الوجهات</small></a>
+  </nav>
+
 </body>
 </html>

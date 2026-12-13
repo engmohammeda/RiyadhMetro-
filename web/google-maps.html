@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-design="modern">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>مترو الرياض على Google Maps — المسارات فوق خريطة جوجل | Riyadh Metro on Google Maps</title>
   <meta name="description" content="شبكة مترو الرياض كاملة (6 مسارات، 83 محطة) مدمجة احترافياً في Google Maps JavaScript API: مسارات بألوانها الرسمية فوق الخريطة، محطات تفاعلية، مخطط رحلات مع الأوقات والأسعار، واتجاهات متحركة. Riyadh Metro network professionally integrated into the Google Maps JavaScript API with interactive stations and an animated journey planner.">
-  <meta name="theme-color" content="#0f172a">
+  <meta name="theme-color" content="#f2f0e9">
   <meta property="og:title" content="مترو الرياض على Google Maps | Riyadh Metro on Google Maps">
   <meta property="og:description" content="المسارات الستة والمحطات فوق خريطة Google مباشرة — مخطط رحلات، أوقات، أسعار، وتصدير.">
   <meta property="og:type" content="website">
@@ -93,6 +93,8 @@
       .gm-scroll { padding: 10px 12px; }
     }
   </style>
+  <link rel="stylesheet" href="modern.css">
+  <script src="prefs.js"></script>
 </head>
 <body class="app-shell">
   <header class="topbar">
@@ -105,6 +107,15 @@
     </div>
     <nav class="top-actions">
       <span class="status-chip" id="status-chip" title=""></span>
+      <details class="pref-menu">
+        <summary aria-label="إعدادات العرض / Display settings" title="إعدادات العرض / Display settings">⚙️ <span class="pref-label">العرض</span></summary>
+        <div class="pref-panel" role="group" aria-label="إعدادات العرض / Display settings">
+          <button type="button" data-pref="text" aria-pressed="false" title="خط أكبر / Larger text">🔠 <span>خط أكبر<span class="pref-en" lang="en">Larger text</span></span></button>
+          <button type="button" data-pref="contrast" aria-pressed="false" title="تباين عالٍ / High contrast">◐ <span>تباين عالٍ<span class="pref-en" lang="en">High contrast</span></span></button>
+          <button type="button" data-pref="motion" aria-pressed="false" title="حركة أقل / Reduce motion">✋ <span>حركة أقل<span class="pref-en" lang="en">Reduce motion</span></span></button>
+          <button type="button" data-pref="reset" class="pref-reset" title="إعادة الضبط / Reset">↺ <span>إعادة الضبط<span class="pref-en" lang="en">Reset</span></span></button>
+        </div>
+      </details>
       <button id="btn-theme" title="الوضع الداكن" data-i18n-title="theme.toggle" aria-label="Theme">🌙</button>
       <select id="lang-select" aria-label="Language"></select>
       <a class="hide-sm" href="index.html" data-i18n="gm.back">← الخريطة التفاعلية</a>

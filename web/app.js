@@ -1356,7 +1356,7 @@
   function applyTheme() {
     document.documentElement.setAttribute('data-theme', state.theme);
     var themeMeta = $('meta[name="theme-color"]');
-    if (themeMeta) themeMeta.content = state.theme === 'dark' ? '#07100d' : '#f3f4ee';
+    if (themeMeta) themeMeta.content = state.theme === 'dark' ? '#0b0e12' : '#f2f0e9';
     var btn = $('#btn-theme');
     // the glyph is decorative — the accessible name comes from aria-label, so
     // hide it and there is no visible-text/name mismatch to reason about.
