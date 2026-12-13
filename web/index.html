@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#07100d">
+  <meta name="theme-color" content="#080e0c">
   <meta name="color-scheme" content="dark light">
   <meta name="description" content="خطّط رحلتك على شبكة مترو الرياض: 6 مسارات، 83 محطة، 176 كم. مخطط تفاعلي حيّ، أوقات وأسعار، دليل ركاب، وبيانات مفتوحة — Riyadh Metro Navigator.">
   <meta name="author" content="Riyadh Metro Navigator — community project">
@@ -34,6 +34,8 @@
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"WebApplication","name":"Riyadh Metro Navigator","alternateName":"مترو الرياض — دليل التنقل","applicationCategory":"TravelApplication","operatingSystem":"Any","inLanguage":["ar","en","ur","hi","bn","fil","fr","ru"],"description":"An independent community guide and journey planner for the Riyadh Metro network."}
   </script>
+  <link rel="stylesheet" href="refresh.css">
+  <script src="prefs.js"></script>
 </head>
 <body class="landing">
   <a class="skip-link" href="#network-workspace" data-scroll-target="network-workspace" data-i18n="a11y.skip">تخطَّ إلى مخطط الرحلات</a>
@@ -63,13 +65,28 @@
         <a href="#network-workspace" data-scroll-target="network-workspace" data-i18n="nav.explore">استكشف الشبكة</a>
         <a href="#lines" data-scroll-target="lines" data-i18n="nav.lines">المسارات</a>
         <a href="#guide" data-scroll-target="guide" data-i18n="nav.guide">دليل الركاب</a>
-        <a href="#data" data-scroll-target="data" data-i18n="nav.data">بيانات مفتوحة</a>
-        <a href="transport.html" data-i18n="nav.transport">الحافلات والمناطق</a>
-        <a href="destinations.html" data-i18n="nav.free">الوجهات المجانية</a>
+        <details class="nav-more">
+          <summary data-i18n="nav.more">المزيد</summary>
+          <div class="nav-more-panel">
+            <a href="#data" data-scroll-target="data" data-i18n="nav.data">بيانات مفتوحة</a>
+            <a href="transport.html" data-i18n="nav.transport">الحافلات والمناطق</a>
+            <a href="destinations.html" data-i18n="nav.free">الوجهات المجانية</a>
+            <a href="https://github.com/engmohammeda/RiyadhMetro-" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </details>
       </nav>
 
       <div class="top-actions">
         <button class="status-chip" id="status-chip" type="button" title="حالة تشغيل المترو" data-i18n-title="status.label"></button>
+        <details class="pref-menu">
+          <summary aria-label="إعدادات العرض / Display settings" title="إعدادات العرض / Display settings">⚙️ <span class="pref-label">العرض</span></summary>
+          <div class="pref-panel" role="group" aria-label="إعدادات العرض / Display settings">
+            <button type="button" data-pref="text" aria-pressed="false" title="خط أكبر / Larger text">🔠 <span>خط أكبر<span class="pref-en" lang="en">Larger text</span></span></button>
+            <button type="button" data-pref="contrast" aria-pressed="false" title="تباين عالٍ / High contrast">◐ <span>تباين عالٍ<span class="pref-en" lang="en">High contrast</span></span></button>
+            <button type="button" data-pref="motion" aria-pressed="false" title="حركة أقل / Reduce motion">✋ <span>حركة أقل<span class="pref-en" lang="en">Reduce motion</span></span></button>
+            <button type="button" data-pref="reset" class="pref-reset" title="إعادة الضبط / Reset">↺ <span>إعادة الضبط<span class="pref-en" lang="en">Reset</span></span></button>
+          </div>
+        </details>
         <button id="btn-theme" type="button" title="الوضع الداكن" data-i18n-title="theme.toggle" data-i18n-aria-label="theme.toggle" aria-label="تغيير المظهر">🌙</button>
         <label class="sr-only" for="lang-select" data-i18n="lang.label">لغة الواجهة</label>
         <select id="lang-select" aria-label="لغة الواجهة" data-i18n-aria-label="lang.label"></select>
@@ -181,6 +198,43 @@
         <span data-i18n="hero.scroll">استكشف الشبكة</span>
         <i aria-hidden="true">↓</i>
       </a>
+    </section>
+
+    <!-- ══════════════════════════════════════════ quick shortcuts -->
+    <section class="quick-access" id="quick" aria-labelledby="quick-title">
+      <div class="shell">
+        <header class="quick-head">
+          <p class="section-eyebrow"><span class="section-eyebrow-line" aria-hidden="true"></span><span data-i18n="quick.eyebrow">ابدأ بسرعة</span></p>
+          <h2 id="quick-title" class="section-title-h" data-i18n="quick.title">ماذا تريد أن تفعل؟</h2>
+          <p class="section-desc" data-i18n="quick.desc">أربعة اختصارات تُوصلك إلى ما تحتاجه بدون تصفّح الصفحة كلها.</p>
+        </header>
+        <div class="quick-grid">
+          <a class="quick-card" href="#network-workspace" data-scroll-target="network-workspace" data-focus-planner>
+            <span class="quick-ic" aria-hidden="true">🧭</span>
+            <b data-i18n="nav.cta">خطّط رحلتك</b>
+            <small data-i18n="quick.planDesc">من وإلى، الوقت، التبديلات والأجرة في نتيجة واحدة واضحة.</small>
+            <span class="quick-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="quick-card" href="#lines" data-scroll-target="lines">
+            <span class="quick-ic" aria-hidden="true">🚇</span>
+            <b data-i18n="nav.lines">المسارات</b>
+            <small data-i18n="quick.linesDesc">استعرض المسارات الستة ومحطاتها ونقاط التبادل.</small>
+            <span class="quick-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="quick-card" href="transport.html">
+            <span class="quick-ic" aria-hidden="true">🚌</span>
+            <b data-i18n="nav.transport">الحافلات والمناطق</b>
+            <small data-i18n="quick.busDesc">88 مساراً و3,010 موقفاً مع مخطّط يجمع المترو والحافلة.</small>
+            <span class="quick-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="quick-card" href="destinations.html">
+            <span class="quick-ic" aria-hidden="true">🎟️</span>
+            <b data-i18n="nav.free">الوجهات المجانية</b>
+            <small data-i18n="quick.freeDesc">65 وجهة موثّقة وكل الواجهات والمماشي مع أقرب محطة.</small>
+            <span class="quick-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
     </section>
 
     <!-- ══════════════════════════════════════════════════ workspace -->
@@ -417,6 +471,13 @@
       </div>
     </div>
   </footer>
+
+  <nav class="mobile-dock" aria-label="التنقل السريع" data-i18n-aria-label="quick.dockAria">
+    <a href="#network-workspace" data-scroll-target="network-workspace" data-focus-planner><span aria-hidden="true">🧭</span><small data-i18n="nav.cta">خطّط رحلتك</small></a>
+    <a href="#lines" data-scroll-target="lines"><span aria-hidden="true">🚇</span><small data-i18n="nav.lines">المسارات</small></a>
+    <a href="transport.html"><span aria-hidden="true">🚌</span><small data-i18n="nav.transport">الحافلات</small></a>
+    <a href="destinations.html"><span aria-hidden="true">🎟️</span><small data-i18n="nav.free">الوجهات</small></a>
+  </nav>
 
   <button class="to-top" id="btn-top" type="button" title="إلى الأعلى" data-i18n-title="top.back" data-i18n-aria-label="top.back" aria-label="إلى الأعلى" hidden>↑</button>
 

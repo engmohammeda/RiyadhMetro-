@@ -1,9 +1,9 @@
 /* Riyadh Metro Navigator — service worker (offline app shell).
  * Map tiles are intentionally NOT cached (tile-provider usage policies); everything else works offline. */
-var VERSION = 'rm-v8';
+var VERSION = 'rm-v9';
 var SHELL = [
-  './', './index.html', './transport.html', './destinations.html', './google-maps.html', './styles.css', './transport.css', './destinations.css',
-  './app.js', './transport.js', './destinations.js', './i18n.js', './hero.js', './manifest.webmanifest',
+  './', './index.html', './transport.html', './destinations.html', './google-maps.html', './styles.css', './transport.css', './destinations.css', './refresh.css',
+  './app.js', './transport.js', './destinations.js', './i18n.js', './hero.js', './prefs.js', './manifest.webmanifest',
   './vendor/fonts/fonts.css',
   // every face fonts.css declares — the app must not fall back offline
   './vendor/fonts/files/ibm-plex-sans-arabic-arabic-400-normal.woff2',

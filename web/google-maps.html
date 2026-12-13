@@ -93,6 +93,8 @@
       .gm-scroll { padding: 10px 12px; }
     }
   </style>
+  <link rel="stylesheet" href="refresh.css">
+  <script src="prefs.js"></script>
 </head>
 <body class="app-shell">
   <header class="topbar">
@@ -105,6 +107,15 @@
     </div>
     <nav class="top-actions">
       <span class="status-chip" id="status-chip" title=""></span>
+      <details class="pref-menu">
+        <summary aria-label="إعدادات العرض / Display settings" title="إعدادات العرض / Display settings">⚙️ <span class="pref-label">العرض</span></summary>
+        <div class="pref-panel" role="group" aria-label="إعدادات العرض / Display settings">
+          <button type="button" data-pref="text" aria-pressed="false" title="خط أكبر / Larger text">🔠 <span>خط أكبر<span class="pref-en" lang="en">Larger text</span></span></button>
+          <button type="button" data-pref="contrast" aria-pressed="false" title="تباين عالٍ / High contrast">◐ <span>تباين عالٍ<span class="pref-en" lang="en">High contrast</span></span></button>
+          <button type="button" data-pref="motion" aria-pressed="false" title="حركة أقل / Reduce motion">✋ <span>حركة أقل<span class="pref-en" lang="en">Reduce motion</span></span></button>
+          <button type="button" data-pref="reset" class="pref-reset" title="إعادة الضبط / Reset">↺ <span>إعادة الضبط<span class="pref-en" lang="en">Reset</span></span></button>
+        </div>
+      </details>
       <button id="btn-theme" title="الوضع الداكن" data-i18n-title="theme.toggle" aria-label="Theme">🌙</button>
       <select id="lang-select" aria-label="Language"></select>
       <a class="hide-sm" href="index.html" data-i18n="gm.back">← الخريطة التفاعلية</a>

@@ -21,6 +21,7 @@
       'skip': 'تخطَّ إلى الدليل', 'lang.label': 'لغة الواجهة',
       'nav.home': 'الرئيسية', 'nav.plan': 'خطّط رحلتك', 'nav.transport': 'الحافلات والمناطق',
       'nav.free': 'الوجهات المجانية', 'nav.waterfronts': 'كل الواجهات', 'nav.cta': 'خطّط رحلتك',
+      'dock.aria': 'التنقل السريع', 'dock.plan': 'خطّط رحلتك', 'dock.lines': 'المسارات', 'dock.bus': 'الحافلات', 'dock.free': 'الوجهات',
       'hero.waterfronts': '🌊 كل الواجهات', 'wf.eyebrow': 'فهرس الواجهات · لا يُغفل أحدها', 'wf.title1': 'كل الواجهات والمماشي', 'wf.title2': 'بحكمها وطريقة الوصول.',
       'wf.desc': 'فهرس شامل لكل واجهة وكورنيش وممشى مائي ورد في البحث، مع المجاني والرمزي والمشروط والمدفوع والموسمي وقيد الإنشاء. الوجهات التي تنطبق عليها شروط الدليل لها بطاقة كاملة في الفهرس أدناه.',
       'wf.kind.free': 'مجاني', 'wf.kind.low': 'رسوم رمزية', 'wf.kind.conditional': 'مجاني مشروط', 'wf.kind.paid': 'مدفوع', 'wf.kind.seasonal': 'موسمي مدفوع', 'wf.kind.upcoming': 'قيد الإنشاء',
@@ -60,6 +61,7 @@
       'skip': 'Skip to the directory', 'lang.label': 'Interface language',
       'nav.home': 'Home', 'nav.plan': 'Plan a trip', 'nav.transport': 'Bus & districts',
       'nav.free': 'Free destinations', 'nav.waterfronts': 'All waterfronts', 'nav.cta': 'Plan a trip',
+      'dock.aria': 'Quick navigation', 'dock.plan': 'Plan a trip', 'dock.lines': 'Lines', 'dock.bus': 'Buses', 'dock.free': 'Destinations',
       'hero.waterfronts': '🌊 All waterfronts', 'wf.eyebrow': 'Waterfront index · none omitted', 'wf.title1': 'Every waterfront & promenade', 'wf.title2': 'with its status and access.',
       'wf.desc': 'A complete index of every waterfront, corniche and waterside promenade found in the research — free, low-cost, conditional, paid, seasonal and under construction. Qualifying destinations also have a full card in the directory below.',
       'wf.kind.free': 'Free', 'wf.kind.low': 'Low cost', 'wf.kind.conditional': 'Conditionally free', 'wf.kind.paid': 'Paid', 'wf.kind.seasonal': 'Ticketed seasonal', 'wf.kind.upcoming': 'Under construction',
@@ -134,6 +136,7 @@
       if (key === 'dir.eyebrow') key = 'dir.eyebrowDynamic';
       el.textContent = t(key, vars);
     });
+    $$('[data-d18n-aria-label]').forEach(el => el.setAttribute('aria-label', t(el.dataset.d18nAriaLabel)));
     var search = $('#dest-search');
     if (search) { search.placeholder = t('ctrl.searchPh'); search.setAttribute('aria-label', t('ctrl.searchAria')); }
     $('#lang-select').value = state.lang;
